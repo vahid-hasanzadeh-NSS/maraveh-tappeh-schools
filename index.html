@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلس مدارس عشایری شهرستان مراوه‌تپه</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{font-family:Tahoma,Arial,sans-serif;color:#202733;background:#f4f6f8}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#173b57;color:white;padding:16px 20px;box-shadow:0 2px 8px #0002}
+h1{font-size:22px;margin:0 0 7px}
+.sub{font-size:13px;opacity:.9}
+.layout{display:grid;grid-template-columns:320px 1fr;gap:12px;padding:12px;height:calc(100vh - 82px);min-height:520px}
+.panel{background:white;border:1px solid #dce2e8;border-radius:12px;padding:12px;overflow:auto}
+.stat{font-weight:bold;margin:4px 0 12px;color:#173b57}
+input{width:100%;padding:11px;border:1px solid #cbd5df;border-radius:8px;font:inherit;margin-bottom:10px}
+#list{display:flex;flex-direction:column;gap:6px}
+.item{border:1px solid #e5e9ee;border-radius:8px;padding:9px;cursor:pointer;background:#fff;text-align:right;font:inherit}
+.item:hover{background:#edf5fa;border-color:#9ab8ce}
+.item small{display:block;color:#697586;margin-top:4px;direction:ltr;text-align:right}
+#map{height:100%;min-height:520px;border-radius:12px;border:1px solid #dce2e8;z-index:1}
+.note{font-size:11px;color:#667085;line-height:1.8;margin-top:12px}
+.leaflet-tooltip.school-label{font-family:Tahoma,Arial,sans-serif;font-size:11px;font-weight:600;color:#18212b;background:#fff;border:1px solid #9aa8b6;border-radius:4px;padding:2px 5px;box-shadow:0 1px 3px #0003;white-space:nowrap}
+.leaflet-popup-content{font-family:Tahoma,Arial,sans-serif;line-height:1.9;text-align:right}
+@media(max-width:760px){.layout{grid-template-columns:1fr;grid-template-rows:42% 58%;height:calc(100vh - 90px)}#map{min-height:280px}.panel{min-height:180px}h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+<h1>اطلس مدارس عشایری شهرستان مراوه‌تپه</h1>
+<div class="sub">نمایش موقعیت مکانی و نام مدارس بر اساس مختصات فایل ارسالی</div>
+</header>
+<div class="layout">
+<aside class="panel">
+<div class="stat">تعداد مدارس: <span id="count">79</span></div>
+<input id="search" type="search" placeholder="جست‌وجوی نام مدرسه یا کد..." aria-label="جست‌وجوی مدرسه">
+<div id="list"></div>
+<div class="note">برای دیدن جزئیات، روی نشانگر یا نام مدرسه کلیک کنید. نام مدارس در حالت عادی نیز کنار نشانگرها نمایش داده می‌شود. نقشه پایه از OpenStreetMap بارگذاری می‌شود و نمایش آن به دسترسی اینترنت وابسته است.</div>
+</aside>
+<div id="map" aria-label="نقشه مدارس عشایری"></div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const schools = [{"name": "شهید مهدی اصغرزاده", "lat": 38.184303, "lon": 56.372139, "code": "40978838"}, {"name": "کاوانلو تیره 1", "lat": 37.808056, "lon": 56.881583, "code": "53732901"}, {"name": "کاوانلو تیره 2", "lat": 37.741813, "lon": 56.926134, "code": "53733101"}, {"name": "عشایری ملوانلو تیره 4", "lat": 37.712557, "lon": 57.009603, "code": "53747008"}, {"name": "عشایری ملوانلو تیره 3", "lat": 37.709574, "lon": 57.02252, "code": "53747103"}, {"name": "عشایر حلوا چشمه", "lat": 37.837772, "lon": 56.961333, "code": "53748909"}, {"name": "شهید صداقت", "lat": 37.651654, "lon": 56.982227, "code": "95142851"}, {"name": "عشایررباط تیره 1", "lat": 38.139226, "lon": 56.365067, "code": "96044649"}, {"name": "خیراباد تیره  3", "lat": 38.016852, "lon": 55.991394, "code": "53732700"}, {"name": "نامانلوتیره 2", "lat": 38.031855, "lon": 56.029588, "code": "53732605"}, {"name": "عشایربلغان", "lat": 38.012566, "lon": 55.868555, "code": "53749001"}, {"name": "هشت مرخ مراوه", "lat": 38.00741, "lon": 55.859335, "code": "53733300"}, {"name": "شهیدرمضانی", "lat": 38.025516, "lon": 55.817021, "code": "53759401"}, {"name": "اسلام آبادتیره ا", "lat": 38.011258, "lon": 55.915822, "code": "53739703"}, {"name": "آموزشگاه عشایری بیک گوگلان", "lat": 38.059066, "lon": 55.929877, "code": "53752301"}, {"name": "ترانلوتیره 1", "lat": 38.022893, "lon": 55.936393, "code": "53732108"}, {"name": "ترانلو تیره 2", "lat": 38.03047, "lon": 55.838165, "code": "53732203"}, {"name": "سیبکانلوتیره 1", "lat": 38.023365, "lon": 55.919604, "code": "53732309"}, {"name": "سیبکانلوتیره 2", "lat": 38.025374, "lon": 55.965377, "code": "53732404"}, {"name": "میلانلو عشایر", "lat": 38.024306, "lon": 55.984032, "code": "53731709"}, {"name": "ترانلوتیره 3", "lat": 38.069829, "lon": 55.903989, "code": "53732002"}, {"name": "تپه خانلق", "lat": 38.006801, "lon": 55.983968, "code": "57675507"}, {"name": "شهید پارسا سوزنی", "lat": 37.753806, "lon": 55.381895, "code": "40978840"}, {"name": "قولیانلوتیره 1", "lat": 37.749477, "lon": 55.384874, "code": "53731201"}, {"name": "رباط _عشایر", "lat": 37.747346, "lon": 55.360552, "code": "53733205"}, {"name": "عشایری قلعه حسن", "lat": 37.683979, "lon": 55.308369, "code": "53747304"}, {"name": "عشایری نقدو", "lat": 37.667059, "lon": 55.418561, "code": "53747801"}, {"name": "عشایرنظرمحمدتیره 1", "lat": 37.653501, "lon": 55.461334, "code": "53748105"}, {"name": "عشایری شهید ستاررمضانی", "lat": 37.656411, "lon": 55.492487, "code": "53748708"}, {"name": "نظرمحمدتیره 2", "lat": 37.609094, "lon": 55.378298, "code": "53759103"}, {"name": "نقدوتیره 2", "lat": 37.67358, "lon": 55.333122, "code": "53759304"}, {"name": "باچوانلو_تیره 2", "lat": 37.848437, "lon": 55.995531, "code": "53715608"}, {"name": "باچوانلوتیره 1", "lat": 37.836678, "lon": 56.046504, "code": "53726701"}, {"name": "عمارلو عشایر", "lat": 37.865297, "lon": 55.884303, "code": "53731000"}, {"name": "قهرمانلوتیره 1", "lat": 37.808743, "lon": 55.724112, "code": "53731307"}, {"name": "روتانلوعشایر", "lat": 37.946627, "lon": 55.663372, "code": "53731804"}, {"name": "عشایری شهیدعظیمیان", "lat": 37.816645, "lon": 55.793543, "code": "53746905"}, {"name": "عشایری روتانلوتیره 2", "lat": 37.944379, "lon": 55.68806, "code": "53748602"}, {"name": "ملوانلوتیره 5", "lat": 37.812623, "lon": 55.652238, "code": "53759209"}, {"name": "شهید ایمانی", "lat": 37.841222, "lon": 56.038597, "code": "95142855"}, {"name": "شهید رجعتی", "lat": 37.852758, "lon": 55.948386, "code": "95142856"}, {"name": "عشایر تپه جیک", "lat": 37.823934, "lon": 55.69874, "code": "96044648"}, {"name": "عشایر پرسیمان", "lat": 37.801387, "lon": 55.743174, "code": "96069727"}, {"name": "هشت مرخ مانه سفیدار", "lat": 37.808743, "lon": 55.724112, "code": "96118526"}, {"name": "قولیانلو تیره 2", "lat": 37.937351, "lon": 55.744833, "code": "53731106"}, {"name": "هفت چاه عشایر", "lat": 37.923594, "lon": 55.788675, "code": "53731901"}, {"name": "عشایری قپز", "lat": 37.918017, "lon": 55.765599, "code": "53746801"}, {"name": "عشایری دشت تقر 1", "lat": 37.990001, "lon": 55.66834, "code": "53747505"}, {"name": "عشایری دشت تقر2", "lat": 37.968327, "lon": 55.605045, "code": "53747600"}, {"name": "عشایری سرخ قلعه", "lat": 37.916396, "lon": 55.818806, "code": "53748200"}, {"name": "عشایری باچوانلوتیره 4", "lat": 38.081876, "lon": 55.638347, "code": "53748306"}, {"name": "عشایری قره چاردک 1", "lat": 37.923915, "lon": 55.792954, "code": "53748401"}, {"name": "عشایری قره چاردک 2", "lat": 37.965188, "lon": 55.725315, "code": "53748803"}, {"name": "عشایری هفت چاه تیره 2", "lat": 37.94415, "lon": 55.805159, "code": "53759008"}, {"name": "شهدای عشایر", "lat": 37.952534, "lon": 55.637634, "code": "95041762"}, {"name": "شهید عمادی", "lat": 38.081833, "lon": 55.638159, "code": "95142854"}, {"name": "قره چاردک 3", "lat": 37.963933, "lon": 55.728187, "code": "96118662"}, {"name": "خیرابادتیره 1", "lat": 37.804505, "lon": 55.520207, "code": "53731402"}, {"name": "خیراباد تیره 2", "lat": 37.825987, "lon": 55.502295, "code": "53731508"}, {"name": "نامانلوتیره1", "lat": 37.859033, "lon": 55.509529, "code": "53732501"}, {"name": "عشایرکلاته زمان", "lat": 37.785965, "lon": 55.446797, "code": "53742400"}, {"name": "عشایری سرداب", "lat": 37.824963, "lon": 55.508831, "code": "53747401"}, {"name": "عشایری میلانلوتیره 2", "lat": 37.816602, "lon": 55.462916, "code": "53747706"}, {"name": "عشایری کلاته زمان تیره 2", "lat": 37.86681, "lon": 55.509265, "code": "53748001"}, {"name": "عشایربیگ", "lat": 37.806393, "lon": 55.511482, "code": "53749107"}, {"name": "عمارلو عشایر تیره 1", "lat": 37.804347, "lon": 55.535981, "code": "96069728"}, {"name": "عشایری سرداب تیره 2", "lat": 37.801283, "lon": 55.420563, "code": "96069946"}, {"name": "شهید علی رستمی", "lat": 37.887133, "lon": 55.659477, "code": "40978839"}, {"name": "قهرمانلو تیره 2", "lat": 37.862464, "lon": 55.321179, "code": "53731603"}, {"name": "قهرمانلوشامیر", "lat": 37.800703, "lon": 55.413549, "code": "53732806"}, {"name": "قهرمانلوتیره 3", "lat": 37.836381, "lon": 55.324929, "code": "53736909"}, {"name": "عشایرقهرمانلوتیره 5", "lat": 37.799207, "lon": 55.38951, "code": "53738500"}, {"name": "عشایرباچوانلوتیره 3", "lat": 37.893981, "lon": 55.296938, "code": "53738606"}, {"name": "عشایرچوبانجق", "lat": 37.90824, "lon": 55.325645, "code": "53738701"}, {"name": "عشایرقهرمانلوتیره 4", "lat": 37.793707, "lon": 55.3595, "code": "53738807"}, {"name": "عشایری ملوانلوتیره 1", "lat": 37.858652, "lon": 55.596037, "code": "53747907"}, {"name": "شهدای مرزبانی", "lat": 37.796117, "lon": 55.398468, "code": "80045795"}, {"name": "شهید جوادی", "lat": 37.855291, "lon": 55.646061, "code": "95142853"}, {"name": "شهید احیا حسنی", "lat": 37.835054, "lon": 55.566274, "code": "95142857"}];
+const map = L.map('map');
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+}).addTo(map);
+const markers = [];
+const list = document.getElementById('list');
+function addSchool(s) {
+  const marker = L.marker([s.lat,s.lon]).addTo(map);
+  marker.bindTooltip(s.name, {permanent:true,direction:'right',offset:[8,0],className:'school-label'});
+  marker.bindPopup(`<b>${s.name}</b><br>کد مدرسه: ${s.code}<br>عرض جغرافیایی: ${s.lat}<br>طول جغرافیایی: ${s.lon}`);
+  markers.push({marker,s});
+}
+schools.forEach(addSchool);
+const bounds = L.latLngBounds(schools.map(s=>[s.lat,s.lon]));
+map.fitBounds(bounds.pad(0.12));
+function renderList(query='') {
+  list.innerHTML='';
+  const q=query.trim().toLocaleLowerCase('fa');
+  const found=schools.filter(s=>s.name.toLocaleLowerCase('fa').includes(q)||s.code.includes(q));
+  document.getElementById('count').textContent=found.length+' از '+schools.length;
+  found.forEach(s=>{
+    const b=document.createElement('button');
+    b.className='item';
+    b.innerHTML=`${s.name}<small>کد: ${s.code}</small>`;
+    b.addEventListener('click',()=>{
+      map.setView([s.lat,s.lon],15);
+      const m=markers.find(x=>x.s===s);
+      if(m) m.marker.openPopup();
+    });
+    list.appendChild(b);
+  });
+}
+document.getElementById('search').addEventListener('input',e=>renderList(e.target.value));
+renderList();
+</script>
+</body>
+</html>
