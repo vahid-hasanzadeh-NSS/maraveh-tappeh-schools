@@ -66,11 +66,53 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .stats-page .stat-card{padding:16px 10px}.stats-page .stat-card strong{font-size:24px}
 @media(max-width:760px){.layout{grid-template-columns:1fr;grid-template-rows:42% 58%;height:calc(100vh - 145px)}#map{min-height:280px}.panel{min-height:180px}h1{font-size:18px}.stats-page{height:calc(100vh - 145px)}.stats-page .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tab-btn{flex:1;padding:10px 6px;font-size:12px}}
 
+
+/* Attendance dashboard */
+.attendance-page{height:calc(100vh - 145px);overflow:auto;padding:18px}
+.attendance-wrap{max-width:1240px;margin:0 auto}
+.attendance-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.attendance-kicker{font-size:11px;color:#16816b;font-weight:bold;margin-bottom:5px}
+.attendance-head h2{margin:0;color:#173b57;font-size:21px}
+.attendance-head p{margin:7px 0 0;color:#667085;font-size:12px}
+.attendance-preview{white-space:nowrap;border:1px solid #e8c77b;background:#fff8e8;color:#855d13;padding:7px 11px;border-radius:20px;font-size:11px;font-weight:bold}
+.attendance-notice{background:#fff8e8;border:1px solid #f0d89c;color:#75551b;border-radius:10px;padding:11px 13px;font-size:12px;line-height:2;margin-bottom:14px}
+.attendance-toolbar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #dce2e8;border-radius:12px;padding:12px;margin-bottom:14px}
+.attendance-toolbar label{display:flex;flex-direction:column;gap:5px;color:#475467;font-size:11px;min-width:155px}
+.attendance-toolbar input,.attendance-toolbar select{margin:0;min-width:0;padding:9px;font-size:12px;background:#fff}
+.attendance-toolbar .attendance-search{flex:1;min-width:220px}
+.attendance-export{border:0;border-radius:8px;background:#173b57;color:#fff;padding:10px 13px;font:inherit;font-size:11px;cursor:pointer}
+.attendance-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:18px}
+.attendance-metric{background:#fff;border:1px solid #dce2e8;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;min-height:112px}
+.attendance-metric span{font-size:11px;color:#667085}.attendance-metric strong{font-size:27px;color:#173b57}.attendance-metric small{font-size:10px;color:#98a2b3}
+.attendance-metric.metric-green{border-top:3px solid #25966f}.attendance-metric.metric-green strong{color:#16815b}
+.attendance-metric.metric-amber{border-top:3px solid #d69a2d}.attendance-metric.metric-amber strong{color:#a66a08}
+.attendance-metric.metric-red{border-top:3px solid #c85a5a}.attendance-metric.metric-red strong{color:#b33a3a}
+.attendance-section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 10px}
+.attendance-section-title h3{font-size:15px;color:#173b57;margin:0}.attendance-section-title p{font-size:11px;color:#667085;margin:5px 0 0}
+.attendance-lock{font-size:10px;color:#475467;background:#edf2f6;border-radius:20px;padding:6px 10px;white-space:nowrap}
+.attendance-table-wrap{overflow:auto;background:#fff;border:1px solid #dce2e8;border-radius:12px}
+.attendance-table{width:100%;border-collapse:collapse;min-width:850px;font-size:11px;text-align:right}
+.attendance-table th{background:#edf3f7;color:#344054;font-weight:bold;padding:12px 10px;white-space:nowrap}
+.attendance-table td{padding:11px 10px;border-top:1px solid #eef1f4;color:#344054;white-space:nowrap}
+.attendance-table tbody tr:hover{background:#f8fafb}
+.attendance-status{display:inline-block;border-radius:20px;padding:4px 9px;font-size:10px;font-weight:bold}
+.attendance-status.present{background:#e8f6ef;color:#14734f}.attendance-status.review{background:#fff4df;color:#98620c}.attendance-status.absent{background:#fdecec;color:#a53636}
+.attendance-footnote{font-size:10px;color:#667085;line-height:2;margin-top:10px}
+@media(max-width:760px){
+ .attendance-page{height:calc(100vh - 145px);padding:10px}
+ .attendance-head{align-items:flex-start}.attendance-head h2{font-size:17px}.attendance-preview{font-size:10px;padding:6px 8px}
+ .attendance-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .attendance-metric{min-height:98px;padding:11px}.attendance-metric strong{font-size:23px}
+ .attendance-toolbar label{flex:1;min-width:130px}.attendance-toolbar .attendance-search{min-width:100%}
+ .attendance-export{width:100%}
+}
+
 </style></head><body>
 <header><h1>اطلس مدارس عشایری شهرستان شیروان</h1><div class="sub">نمایش موقعیت مکانی و پرونده اطلاعاتی مدارس عشایری شهرستان شیروان</div></header>
 <nav class="tabbar" aria-label="بخش‌های اطلس">
 <button type="button" class="tab-btn active" data-tab="mapTab" draggable="true">نقشه مدارس <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 <button type="button" class="tab-btn" data-tab="statsTab" draggable="true">پنل آماری <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
+<button type="button" class="tab-btn" data-tab="attendanceTab" draggable="true">پایش حضور معلمان <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 </nav>
 <section id="mapTab" class="tab-content active">
 <div class="layout"><aside class="panel"><div class="stat">تعداد مدارس: <span id="count">در حال بارگذاری...</span></div>
@@ -93,6 +135,77 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 <div class="stat-card"><span>تعداد کانکس‌ها</span><strong id="statKiosks">—</strong></div>
 <div class="stat-card"><span>سایر ساختمان‌ها و فضاها</span><strong id="statBuildings">—</strong></div>
 </div></section>
+</section>
+
+<section id="attendanceTab" class="tab-content attendance-page">
+  <div class="attendance-wrap">
+    <div class="attendance-head">
+      <div>
+        <div class="attendance-kicker">مدیریت و نظارت میدانی</div>
+        <h2>سامانه پایش حضور معلمان عشایری</h2>
+        <p>گزارش اعلام حضور، موقعیت ثبت‌شده و موارد نیازمند بررسی</p>
+      </div>
+      <span class="attendance-preview">پیش‌نمایش طراحی</span>
+    </div>
+
+    <div class="attendance-notice">
+      <strong>توجه:</strong>
+      این صفحه در حال حاضر فقط پیش‌نمایش رابط کاربری است. هنوز به پایگاه داده و GPS معلمان متصل نیست؛
+      بنابراین هیچ‌یک از اعداد و ردیف‌های نمونه، گزارش واقعی حضور محسوب نمی‌شوند.
+    </div>
+
+    <div class="attendance-toolbar">
+      <label>تاریخ گزارش
+        <input type="date" id="attendanceDate">
+      </label>
+      <label>وضعیت
+        <select id="attendanceStatus">
+          <option value="all">همه وضعیت‌ها</option>
+          <option value="present">اعلام حضور</option>
+          <option value="review">نیازمند بررسی</option>
+          <option value="absent">ثبت‌نشده</option>
+        </select>
+      </label>
+      <label class="attendance-search">جست‌وجو
+        <input type="search" id="attendanceSearch" placeholder="نام معلم، مدرسه یا کد پرسنلی">
+      </label>
+      <button type="button" class="attendance-export" id="attendanceExport">دریافت گزارش نمونه CSV</button>
+    </div>
+
+    <div class="attendance-metrics">
+      <article class="attendance-metric">
+        <span>کل معلمان مشمول</span><strong id="attTotal">—</strong><small>پس از اتصال بانک معلمان</small>
+      </article>
+      <article class="attendance-metric metric-green">
+        <span>اعلام حضور</span><strong id="attPresent">—</strong><small>ثبت موفق موقعیت</small>
+      </article>
+      <article class="attendance-metric metric-amber">
+        <span>نیازمند بررسی</span><strong id="attReview">—</strong><small>مغایرت یا دقت پایین GPS</small>
+      </article>
+      <article class="attendance-metric metric-red">
+        <span>ثبت‌نشده</span><strong id="attAbsent">—</strong><small>تا پایان مهلت اعلام حضور</small>
+      </article>
+    </div>
+
+    <div class="attendance-section-title">
+      <div><h3>فهرست وضعیت معلمان</h3><p id="attendanceResultCount">نمونه نمایشی؛ منتظر اتصال داده‌ها</p></div>
+      <span class="attendance-lock">دسترسی مدیر سامانه</span>
+    </div>
+
+    <div class="attendance-table-wrap">
+      <table class="attendance-table">
+        <thead><tr>
+          <th>ردیف</th><th>نام معلم</th><th>نام مدرسه</th><th>کد پرسنلی</th>
+          <th>ساعت ثبت</th><th>فاصله تا مدرسه</th><th>دقت GPS</th><th>وضعیت</th>
+        </tr></thead>
+        <tbody id="attendanceRows"></tbody>
+      </table>
+    </div>
+    <div class="attendance-footnote">
+      فاصله از مدرسه صرفاً برای بررسی اولیه است. محدوده مجاز هر مدرسه باید جداگانه تعیین شود؛
+      GPS نیز به‌تنهایی اثبات قطعی حضور فیزیکی یا جلوگیری کامل از جعل موقعیت نیست.
+    </div>
+  </div>
 </section>
 <script>
 'use strict';
@@ -286,6 +399,38 @@ document.addEventListener('click',e=>{
   }
   if(e.target&&e.target.id==='clearRoute') clearRoute();
 });
+
+const attendanceDemo = [
+  {name:'نمونه: معلم الف',school:'مدرسه عشایری نمونه ۱',code:'—',time:'۰۸:۱۲',distance:'۱۲۰ متر',accuracy:'۱۲ متر',status:'present'},
+  {name:'نمونه: معلم ب',school:'مدرسه عشایری نمونه ۲',code:'—',time:'۰۸:۲۶',distance:'۲٫۴ کیلومتر',accuracy:'۱۸ متر',status:'review'},
+  {name:'نمونه: معلم ج',school:'مدرسه عشایری نمونه ۳',code:'—',time:'—',distance:'—',accuracy:'—',status:'absent'}
+];
+const attendanceStatusLabels={present:'اعلام حضور',review:'نیازمند بررسی',absent:'ثبت‌نشده'};
+function renderAttendance(){
+  const body=document.getElementById('attendanceRows');
+  if(!body)return;
+  const status=document.getElementById('attendanceStatus').value;
+  const q=document.getElementById('attendanceSearch').value.trim().toLocaleLowerCase('fa');
+  const rows=attendanceDemo.filter(x=>(status==='all'||x.status===status)&&[x.name,x.school,x.code].some(v=>v.toLocaleLowerCase('fa').includes(q)));
+  body.innerHTML=rows.map((x,i)=>`<tr><td>${i+1}</td><td>${x.name}</td><td>${x.school}</td><td>${x.code}</td><td>${x.time}</td><td>${x.distance}</td><td>${x.accuracy}</td><td><span class="attendance-status ${x.status}">${attendanceStatusLabels[x.status]}</span></td></tr>`).join('')||'<tr><td colspan="8" style="text-align:center;padding:24px;color:#667085">موردی مطابق فیلتر پیدا نشد.</td></tr>';
+  document.getElementById('attendanceResultCount').textContent=`${rows.length} ردیف نمونه از ${attendanceDemo.length} ردیف نمایشی`;
+  document.getElementById('attTotal').textContent='—';
+  document.getElementById('attPresent').textContent='—';
+  document.getElementById('attReview').textContent='—';
+  document.getElementById('attAbsent').textContent='—';
+}
+document.getElementById('attendanceStatus').addEventListener('change',renderAttendance);
+document.getElementById('attendanceSearch').addEventListener('input',renderAttendance);
+document.getElementById('attendanceDate').value=new Date().toISOString().slice(0,10);
+document.getElementById('attendanceExport').addEventListener('click',()=>{
+  const header=['نام معلم','مدرسه','کد پرسنلی','ساعت ثبت','فاصله تا مدرسه','دقت GPS','وضعیت'];
+  const rows=attendanceDemo.map(x=>[x.name,x.school,x.code,x.time,x.distance,x.accuracy,attendanceStatusLabels[x.status]]);
+  const csv='\\uFEFF'+[header,...rows].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\\n');
+  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
+  const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='attendance-preview.csv';a.click();URL.revokeObjectURL(url);
+});
+renderAttendance();
+
 function activateTab(button) {
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b===button));
   document.querySelectorAll('.tab-content').forEach(panel=>panel.classList.toggle('active',panel.id===button.dataset.tab));
@@ -307,7 +452,7 @@ document.querySelectorAll('.tab-btn').forEach(button=>{
   });
 });
 function saveTabOrder(){localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(','));}
-function restoreTabOrder(){const saved=localStorage.getItem('atlasTabOrder');if(!saved)return;const bar=document.querySelector('.tabbar');saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});}
+function restoreTabOrder(){const bar=document.querySelector('.tabbar');const saved=(localStorage.getItem('atlasTabOrder')||'').split(',').filter(Boolean);const ordered=new Set();saved.forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b){bar.appendChild(b);ordered.add(id);}});bar.querySelectorAll('.tab-btn').forEach(b=>{if(!ordered.has(b.dataset.tab))bar.appendChild(b);});}
 document.querySelectorAll('.tab-move [data-move]').forEach(control=>control.addEventListener('click',e=>{
   e.stopPropagation();const tab=control.closest('.tab-btn');const dir=control.dataset.move;const sibling=dir==='left'?tab.previousElementSibling:tab.nextElementSibling;
   if(!sibling||!sibling.classList.contains('tab-btn'))return;
