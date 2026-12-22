@@ -67,52 +67,40 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 @media(max-width:760px){.layout{grid-template-columns:1fr;grid-template-rows:42% 58%;height:calc(100vh - 145px)}#map{min-height:280px}.panel{min-height:180px}h1{font-size:18px}.stats-page{height:calc(100vh - 145px)}.stats-page .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tab-btn{flex:1;padding:10px 6px;font-size:12px}}
 
 
-/* Attendance dashboard */
-.attendance-page{height:calc(100vh - 145px);overflow:auto;padding:18px}
-.attendance-wrap{max-width:1240px;margin:0 auto}
-.attendance-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
-.attendance-kicker{font-size:11px;color:#16816b;font-weight:bold;margin-bottom:5px}
-.attendance-head h2{margin:0;color:#173b57;font-size:21px}
-.attendance-head p{margin:7px 0 0;color:#667085;font-size:12px}
-.attendance-preview{white-space:nowrap;border:1px solid #e8c77b;background:#fff8e8;color:#855d13;padding:7px 11px;border-radius:20px;font-size:11px;font-weight:bold}
-.attendance-notice{background:#fff8e8;border:1px solid #f0d89c;color:#75551b;border-radius:10px;padding:11px 13px;font-size:12px;line-height:2;margin-bottom:14px}
-.attendance-toolbar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #dce2e8;border-radius:12px;padding:12px;margin-bottom:14px}
-.attendance-toolbar label{display:flex;flex-direction:column;gap:5px;color:#475467;font-size:11px;min-width:155px}
-.attendance-toolbar input,.attendance-toolbar select{margin:0;min-width:0;padding:9px;font-size:12px;background:#fff}
-.attendance-toolbar .attendance-search{flex:1;min-width:220px}
-.attendance-export{border:0;border-radius:8px;background:#173b57;color:#fff;padding:10px 13px;font:inherit;font-size:11px;cursor:pointer}
-.attendance-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:18px}
-.attendance-metric{background:#fff;border:1px solid #dce2e8;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;min-height:112px}
-.attendance-metric span{font-size:11px;color:#667085}.attendance-metric strong{font-size:27px;color:#173b57}.attendance-metric small{font-size:10px;color:#98a2b3}
-.attendance-metric.metric-green{border-top:3px solid #25966f}.attendance-metric.metric-green strong{color:#16815b}
-.attendance-metric.metric-amber{border-top:3px solid #d69a2d}.attendance-metric.metric-amber strong{color:#a66a08}
-.attendance-metric.metric-red{border-top:3px solid #c85a5a}.attendance-metric.metric-red strong{color:#b33a3a}
-.attendance-section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 10px}
-.attendance-section-title h3{font-size:15px;color:#173b57;margin:0}.attendance-section-title p{font-size:11px;color:#667085;margin:5px 0 0}
-.attendance-lock{font-size:10px;color:#475467;background:#edf2f6;border-radius:20px;padding:6px 10px;white-space:nowrap}
-.attendance-table-wrap{overflow:auto;background:#fff;border:1px solid #dce2e8;border-radius:12px}
-.attendance-table{width:100%;border-collapse:collapse;min-width:850px;font-size:11px;text-align:right}
-.attendance-table th{background:#edf3f7;color:#344054;font-weight:bold;padding:12px 10px;white-space:nowrap}
-.attendance-table td{padding:11px 10px;border-top:1px solid #eef1f4;color:#344054;white-space:nowrap}
-.attendance-table tbody tr:hover{background:#f8fafb}
-.attendance-status{display:inline-block;border-radius:20px;padding:4px 9px;font-size:10px;font-weight:bold}
-.attendance-status.present{background:#e8f6ef;color:#14734f}.attendance-status.review{background:#fff4df;color:#98620c}.attendance-status.absent{background:#fdecec;color:#a53636}
-.attendance-footnote{font-size:10px;color:#667085;line-height:2;margin-top:10px}
-@media(max-width:760px){
- .attendance-page{height:calc(100vh - 145px);padding:10px}
- .attendance-head{align-items:flex-start}.attendance-head h2{font-size:17px}.attendance-preview{font-size:10px;padding:6px 8px}
- .attendance-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
- .attendance-metric{min-height:98px;padding:11px}.attendance-metric strong{font-size:23px}
- .attendance-toolbar label{flex:1;min-width:130px}.attendance-toolbar .attendance-search{min-width:100%}
- .attendance-export{width:100%}
-}
+#attendanceTab{padding:14px;height:calc(100vh - 145px);overflow:auto}
+#attendanceTab .attendance-app{max-width:820px;margin:0 auto;color:#1f2937;line-height:1.8}
+#attendanceTab .attendance-app main{max-width:760px;margin:0 auto}
+#attendanceTab .attendance-app .att-header,
+#attendanceTab .attendance-app .card{background:#fff;border:1px solid #dbe3ed;border-radius:14px;padding:18px;margin-bottom:16px}
+#attendanceTab .attendance-app .att-header{background:#173b63;color:white}
+#attendanceTab .attendance-app h1{font-size:1.35rem;margin:0 0 8px}
+#attendanceTab .attendance-app h2{font-size:1.08rem;margin:0 0 12px;color:#173b63}
+#attendanceTab .attendance-app p{margin:8px 0}
+#attendanceTab .attendance-app label{display:block;font-weight:bold;margin:10px 0 5px}
+#attendanceTab .attendance-app input,
+#attendanceTab .attendance-app select,
+#attendanceTab .attendance-app button{font:inherit;width:100%;padding:11px 12px;border:1px solid #bdc9d8;border-radius:9px;background:#fff}
+#attendanceTab .attendance-app button{background:#1764a5;color:#fff;border:0;font-weight:bold;cursor:pointer;margin-top:12px}
+#attendanceTab .attendance-app button:disabled{opacity:.5;cursor:not-allowed}
+#attendanceTab .attendance-app .secondary{background:#536579}
+#attendanceTab .attendance-app .status{padding:12px;border-radius:9px;background:#eef3f8;margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+#attendanceTab .attendance-app .ok{background:#e8f6ed;color:#14532d}
+#attendanceTab .attendance-app .err{background:#fff0f0;color:#991b1b}
+#attendanceTab .attendance-app .warn{background:#fff7df;color:#854d0e}
+#attendanceTab .attendance-app .muted{color:#d9e5f2;font-size:.9rem}
+#attendanceTab .attendance-app .small{font-size:.88rem;color:#536579}
+#attendanceTab .attendance-app .school{border:1px solid #dbe3ed;border-radius:9px;padding:10px;margin:8px 0}
+#attendanceTab .attendance-app .hidden{display:none}
+#attendanceTab .attendance-app code{direction:ltr;unicode-bidi:embed;overflow-wrap:anywhere}
+#attendanceTab .attendance-app footer{font-size:.85rem;color:#536579;text-align:center;padding:8px}
+@media(max-width:760px){#attendanceTab{padding:9px}#attendanceTab .attendance-app .att-header,#attendanceTab .attendance-app .card{padding:13px}}
 
 </style></head><body>
 <header><h1>اطلس مدارس عشایری شهرستان شیروان</h1><div class="sub">نمایش موقعیت مکانی و پرونده اطلاعاتی مدارس عشایری شهرستان شیروان</div></header>
 <nav class="tabbar" aria-label="بخش‌های اطلس">
 <button type="button" class="tab-btn active" data-tab="mapTab" draggable="true">نقشه مدارس <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 <button type="button" class="tab-btn" data-tab="statsTab" draggable="true">پنل آماری <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
-<button type="button" class="tab-btn" data-tab="attendanceTab" draggable="true">پایش حضور معلمان <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
+<button type="button" class="tab-btn" data-tab="attendanceTab" draggable="true">حضور و غیاب <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 </nav>
 <section id="mapTab" class="tab-content active">
 <div class="layout"><aside class="panel"><div class="stat">تعداد مدارس: <span id="count">در حال بارگذاری...</span></div>
@@ -136,77 +124,339 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 <div class="stat-card"><span>سایر ساختمان‌ها و فضاها</span><strong id="statBuildings">—</strong></div>
 </div></section>
 </section>
-
 <section id="attendanceTab" class="tab-content attendance-page">
-  <div class="attendance-wrap">
-    <div class="attendance-head">
-      <div>
-        <div class="attendance-kicker">مدیریت و نظارت میدانی</div>
-        <h2>سامانه پایش حضور معلمان عشایری</h2>
-        <p>گزارش اعلام حضور، موقعیت ثبت‌شده و موارد نیازمند بررسی</p>
-      </div>
-      <span class="attendance-preview">پیش‌نمایش طراحی</span>
-    </div>
 
-    <div class="attendance-notice">
-      <strong>توجه:</strong>
-      این صفحه در حال حاضر فقط پیش‌نمایش رابط کاربری است. هنوز به پایگاه داده و GPS معلمان متصل نیست؛
-      بنابراین هیچ‌یک از اعداد و ردیف‌های نمونه، گزارش واقعی حضور محسوب نمی‌شوند.
-    </div>
+<div class="attendance-app"><main>
+<header class="att-header">
+  <h1>صفحه آزمایشی ثبت حضور و غیاب</h1>
+  <p>اطلس مدارس عشایری شهرستان شیروان</p>
+  <p class="muted">این صفحه مستقل است و فایل‌های اصلی اطلس را تغییر نمی‌دهد.</p>
+</header>
 
-    <div class="attendance-toolbar">
-      <label>تاریخ گزارش
-        <input type="date" id="attendanceDate">
-      </label>
-      <label>وضعیت
-        <select id="attendanceStatus">
-          <option value="all">همه وضعیت‌ها</option>
-          <option value="present">اعلام حضور</option>
-          <option value="review">نیازمند بررسی</option>
-          <option value="absent">ثبت‌نشده</option>
-        </select>
-      </label>
-      <label class="attendance-search">جست‌وجو
-        <input type="search" id="attendanceSearch" placeholder="نام معلم، مدرسه یا کد پرسنلی">
-      </label>
-      <button type="button" class="attendance-export" id="attendanceExport">دریافت گزارش نمونه CSV</button>
-    </div>
-
-    <div class="attendance-metrics">
-      <article class="attendance-metric">
-        <span>کل معلمان مشمول</span><strong id="attTotal">—</strong><small>پس از اتصال بانک معلمان</small>
-      </article>
-      <article class="attendance-metric metric-green">
-        <span>اعلام حضور</span><strong id="attPresent">—</strong><small>ثبت موفق موقعیت</small>
-      </article>
-      <article class="attendance-metric metric-amber">
-        <span>نیازمند بررسی</span><strong id="attReview">—</strong><small>مغایرت یا دقت پایین GPS</small>
-      </article>
-      <article class="attendance-metric metric-red">
-        <span>ثبت‌نشده</span><strong id="attAbsent">—</strong><small>تا پایان مهلت اعلام حضور</small>
-      </article>
-    </div>
-
-    <div class="attendance-section-title">
-      <div><h3>فهرست وضعیت معلمان</h3><p id="attendanceResultCount">نمونه نمایشی؛ منتظر اتصال داده‌ها</p></div>
-      <span class="attendance-lock">دسترسی مدیر سامانه</span>
-    </div>
-
-    <div class="attendance-table-wrap">
-      <table class="attendance-table">
-        <thead><tr>
-          <th>ردیف</th><th>نام معلم</th><th>نام مدرسه</th><th>کد پرسنلی</th>
-          <th>ساعت ثبت</th><th>فاصله تا مدرسه</th><th>دقت GPS</th><th>وضعیت</th>
-        </tr></thead>
-        <tbody id="attendanceRows"></tbody>
-      </table>
-    </div>
-    <div class="attendance-footnote">
-      فاصله از مدرسه صرفاً برای بررسی اولیه است. محدوده مجاز هر مدرسه باید جداگانه تعیین شود؛
-      GPS نیز به‌تنهایی اثبات قطعی حضور فیزیکی یا جلوگیری کامل از جعل موقعیت نیست.
-    </div>
-  </div>
+<section class="card">
+  <h2>۱. شناسایی معلم</h2>
+  <label for="personnel">کد پرسنلی</label>
+  <input id="personnel" inputmode="numeric" autocomplete="off" placeholder="کد پرسنلی را وارد کنید">
+  <button id="lookupBtn">بررسی معلم و دریافت مدارس</button>
+  <div id="teacherResult" class="status">هنوز جست‌وجویی انجام نشده است.</div>
+  <div id="schools"></div>
 </section>
+
+<section class="card">
+  <h2>۲. ثبت دستگاه آزمایشی</h2>
+  <p class="small">شناسه زیر در همین مرورگر نگهداری می‌شود و شناسه سخت‌افزاری یا IMEI گوشی نیست.</p>
+  <div class="status"><strong>شناسه این مرورگر:</strong><br><code id="deviceId"></code></div>
+  <button id="deviceBtn" disabled>ارسال درخواست ثبت دستگاه</button>
+  <div id="deviceResult" class="status">ابتدا معلم را شناسایی کنید.</div>
+</section>
+
+<section class="card">
+  <h2>۳. آزمایش ثبت حضور</h2>
+  <label for="schoolSelect">مدرسه محل حضور</label>
+  <select id="schoolSelect" disabled>
+    <option value="">ابتدا اطلاعات معلم را دریافت کنید</option>
+  </select>
+  <button id="attendanceBtn" disabled>دریافت موقعیت و ثبت آزمایشی حضور</button>
+  <div id="attendanceResult" class="status">ثبت حضور پس از تأیید دستگاه امکان‌پذیر است.</div>
+</section>
+
+<section class="card">
+  <h2>۴. مدیریت درخواست دستگاه‌ها</h2>
+  <p class="small">این قسمت فقط برای مدیر است. رمز مدیریتی در این صفحه ذخیره نمی‌شود و با بستن یا تازه‌سازی صفحه از حافظه پاک می‌شود.</p>
+  <label for="adminToken">رمز مدیریتی</label>
+  <input id="adminToken" type="password" autocomplete="off" placeholder="رمز محرمانه مدیر را وارد کنید">
+  <button id="adminLoginBtn">ورود مدیر و مشاهده درخواست‌ها</button>
+  <div id="adminResult" class="status">برای مشاهده درخواست‌های در انتظار، مدیر باید وارد شود.</div>
+  <div id="pendingDevices"></div>
+</section>
+
+<section class="card">
+  <h2>وضعیت ارتباط با سرور</h2>
+  <button class="secondary" id="healthBtn">آزمایش اتصال Worker و D1</button>
+  <div id="healthResult" class="status">برای آزمایش اتصال، دکمه را بزنید.</div>
+</section>
+
+<footer>
+  نسخه آزمایشی ـ از ثبت اطلاعات واقعی و حساس تا تکمیل احراز هویت و امنیت سامانه خودداری کنید.
+</footer>
+</main></div>
+
+
+</section>
+<script>
+
+(() => {
+  "use strict";
+  const API = "https://shirvan-attendance-api.hasanzadeh46.workers.dev";
+  const $ = id => document.getElementById(id);
+  let currentTeacher = null;
+  let currentSchools = [];
+  let deviceApproved = false;
+  // رمز مدیر فقط در حافظه همین صفحه می‌ماند؛ هرگز در localStorage ذخیره نمی‌شود.
+  let adminToken = "";
+
+  function makeDeviceId() {
+    const key = "shirvan_attendance_test_device_id";
+    let value = localStorage.getItem(key);
+    if (!value) {
+      value = (crypto.randomUUID
+        ? crypto.randomUUID()
+        : "dev-" + Date.now() + "-" + Math.random().toString(16).slice(2));
+      localStorage.setItem(key, value);
+    }
+    return value;
+  }
+
+  const deviceId = makeDeviceId();
+  $("deviceId").textContent = deviceId;
+
+  function show(id, message, type = "") {
+    const el = $(id);
+    el.className = "status" + (type ? " " + type : "");
+    el.textContent = message;
+  }
+
+  async function post(path, data) {
+    const response = await fetch(API + path, {
+      method: "POST",
+      headers: {"Content-Type":"application/json"},
+      body: JSON.stringify(data)
+    });
+    let result;
+    try { result = await response.json(); }
+    catch { throw new Error("پاسخ سرور JSON معتبر نیست."); }
+    if (!response.ok && !result.status) {
+      throw new Error(result.error || "خطای سرور: " + response.status);
+    }
+    return {response, result};
+  }
+
+  async function adminRequest(path, method = "GET", data = undefined) {
+    const options = {
+      method,
+      headers: {"Authorization": "Bearer " + adminToken}
+    };
+    if (data !== undefined) {
+      options.headers["Content-Type"] = "application/json";
+      options.body = JSON.stringify(data);
+    }
+    const response = await fetch(API + path, options);
+    let result;
+    try { result = await response.json(); }
+    catch { throw new Error("پاسخ سرور معتبر نیست."); }
+    if (!response.ok) throw new Error(result.error || "خطای سرور: " + response.status);
+    return result;
+  }
+
+  function renderPendingDevices(devices) {
+    const container = $("pendingDevices");
+    container.innerHTML = "";
+    if (!devices.length) {
+      show("adminResult", "در حال حاضر درخواست تأییدنشده‌ای وجود ندارد.", "ok");
+      return;
+    }
+    show("adminResult", "تعداد درخواست‌های در انتظار تأیید: " + devices.length, "warn");
+    devices.forEach(device => {
+      const card = document.createElement("div");
+      card.className = "school";
+      const title = document.createElement("strong");
+      title.textContent = device.teacher_name + " ـ کد پرسنلی: " + device.personnel_code;
+      const details = document.createElement("div");
+      details.className = "small";
+      details.textContent = "دستگاه: " + device.device_name +
+        " | زمان درخواست: " + (device.first_seen_at || "نامشخص");
+      const approve = document.createElement("button");
+      approve.textContent = "تأیید این دستگاه";
+      approve.addEventListener("click", async () => {
+        if (!confirm("دستگاه این معلم تأیید شود؟")) return;
+        approve.disabled = true;
+        try {
+          const result = await adminRequest("/api/admin/devices/approve", "POST", {
+            device_id: device.device_id
+          });
+          show("adminResult", result.message || "دستگاه تأیید شد.", "ok");
+          await loadPendingDevices();
+        } catch (e) {
+          show("adminResult", "تأیید انجام نشد: " + e.message, "err");
+          approve.disabled = false;
+        }
+      });
+      card.append(title, details, approve);
+      container.appendChild(card);
+    });
+  }
+
+  async function loadPendingDevices() {
+    const result = await adminRequest("/api/admin/devices/pending");
+    if (result.status !== "success") throw new Error("فهرست درخواست‌ها دریافت نشد.");
+    renderPendingDevices(result.devices || []);
+  }
+
+  $("adminLoginBtn").addEventListener("click", async () => {
+    const entered = $("adminToken").value.trim();
+    if (!entered) {
+      show("adminResult", "رمز مدیریتی را وارد کنید.", "warn");
+      return;
+    }
+    adminToken = entered;
+    $("adminLoginBtn").disabled = true;
+    show("adminResult", "در حال بررسی دسترسی مدیر...");
+    try {
+      await loadPendingDevices();
+      $("adminToken").value = "";
+    } catch (e) {
+      adminToken = "";
+      show("adminResult", "ورود ناموفق بود: " + e.message, "err");
+      $("pendingDevices").innerHTML = "";
+    } finally {
+      $("adminLoginBtn").disabled = false;
+    }
+  });
+
+  $("healthBtn").addEventListener("click", async () => {
+    show("healthResult", "در حال بررسی...");
+    try {
+      const response = await fetch(API + "/health");
+      const data = await response.json();
+      if (!response.ok || data.database !== "connected") {
+        throw new Error(data.message || "اتصال پایگاه داده تأیید نشد.");
+      }
+      show("healthResult", "اتصال موفق است.\nWorker فعال است و D1 متصل است.", "ok");
+    } catch (e) {
+      show("healthResult", "ارتباط برقرار نشد: " + e.message, "err");
+    }
+  });
+
+  $("lookupBtn").addEventListener("click", async () => {
+    const code = $("personnel").value.trim();
+    if (!code) {
+      show("teacherResult", "لطفاً کد پرسنلی را وارد کنید.", "warn");
+      return;
+    }
+    $("lookupBtn").disabled = true;
+    show("teacherResult", "در حال جست‌وجوی معلم...");
+    $("schools").innerHTML = "";
+    $("schoolSelect").innerHTML = '<option value="">در حال دریافت...</option>';
+    $("schoolSelect").disabled = true;
+    $("deviceBtn").disabled = true;
+    $("attendanceBtn").disabled = true;
+    currentTeacher = null;
+    currentSchools = [];
+    deviceApproved = false;
+
+    try {
+      const {result} = await post("/api/teacher", {personnel_code: code});
+      if (result.status !== "success" || !result.teacher) {
+        throw new Error(result.error || "اطلاعات معلم دریافت نشد.");
+      }
+      currentTeacher = result.teacher;
+      currentSchools = result.schools || [];
+      show("teacherResult",
+        "معلم پیدا شد: " + currentTeacher.teacher_name +
+        "\nکد پرسنلی: " + currentTeacher.personnel_code +
+        "\nتعداد مدارس فعال: " + currentSchools.length, "ok");
+
+      const select = $("schoolSelect");
+      select.innerHTML = '<option value="">مدرسه را انتخاب کنید</option>';
+      currentSchools.forEach(s => {
+        const option = document.createElement("option");
+        option.value = s.school_code;
+        option.textContent = s.school_name + " (" + s.school_code + ")";
+        select.appendChild(option);
+
+        const div = document.createElement("div");
+        div.className = "school";
+        const name = document.createElement("strong");
+        name.textContent = s.school_name;
+        const detail = document.createElement("div");
+        detail.className = "small";
+        detail.textContent = "کد مدرسه: " + s.school_code +
+          " | شعاع ثبت‌شده: " + (s.allowed_radius_m ?? "نامشخص") + " متر";
+        div.append(name, detail);
+        $("schools").appendChild(div);
+      });
+      select.disabled = currentSchools.length === 0;
+      $("deviceBtn").disabled = false;
+    } catch (e) {
+      show("teacherResult", "خطا در دریافت اطلاعات: " + e.message, "err");
+      $("schoolSelect").innerHTML = '<option value="">اطلاعات دریافت نشد</option>';
+    } finally {
+      $("lookupBtn").disabled = false;
+    }
+  });
+
+  $("deviceBtn").addEventListener("click", async () => {
+    if (!currentTeacher) return;
+    $("deviceBtn").disabled = true;
+    show("deviceResult", "در حال ارسال درخواست ثبت دستگاه...");
+    try {
+      const {response, result} = await post("/api/device/register", {
+        personnel_code: currentTeacher.personnel_code,
+        device_id: deviceId,
+        device_name: navigator.userAgent.slice(0, 120)
+      });
+      if (result.status === "registered") {
+        deviceApproved = true;
+        $("attendanceBtn").disabled = !$("schoolSelect").value;
+        show("deviceResult", "این دستگاه قبلاً تأیید شده است.", "ok");
+      } else if (result.status === "pending") {
+        deviceApproved = false;
+        show("deviceResult",
+          result.message || "درخواست ثبت شد و منتظر تأیید مدیر است.", "warn");
+      } else if (result.status === "blocked") {
+        show("deviceResult", result.error || "این دستگاه برای معلم دیگری ثبت شده است.", "err");
+      } else {
+        show("deviceResult", result.message || result.error || JSON.stringify(result), response.ok ? "ok" : "warn");
+      }
+    } catch (e) {
+      show("deviceResult", "خطا در ثبت دستگاه: " + e.message, "err");
+    } finally {
+      $("deviceBtn").disabled = false;
+    }
+  });
+
+  $("schoolSelect").addEventListener("change", () => {
+    $("attendanceBtn").disabled = !(deviceApproved && $("schoolSelect").value);
+  });
+
+  $("attendanceBtn").addEventListener("click", async () => {
+    if (!currentTeacher || !deviceApproved || !$("schoolSelect").value) return;
+    if (!navigator.geolocation) {
+      show("attendanceResult", "این مرورگر از موقعیت مکانی پشتیبانی نمی‌کند.", "err");
+      return;
+    }
+    $("attendanceBtn").disabled = true;
+    show("attendanceResult", "در حال دریافت موقعیت مکانی؛ اجازه دسترسی GPS را صادر کنید...");
+    navigator.geolocation.getCurrentPosition(async position => {
+      try {
+        const {result} = await post("/api/attendance", {
+          personnel_code: currentTeacher.personnel_code,
+          school_code: $("schoolSelect").value,
+          device_id: deviceId,
+          latitude: position.coords.latitude,
+          longitude: position.coords.longitude,
+          accuracy_m: position.coords.accuracy,
+          submission_id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now())
+        });
+        const state = result.attendance_status || result.status || "نامشخص";
+        show("attendanceResult",
+          (result.message || result.error || "پاسخ سرور دریافت شد.") +
+          "\nوضعیت: " + state +
+          (result.distance_m != null ? "\nفاصله تا مدرسه: " + result.distance_m + " متر" : ""),
+          result.status === "success" ? "ok" : "warn");
+      } catch (e) {
+        show("attendanceResult", "خطا در ثبت حضور: " + e.message, "err");
+      } finally {
+        $("attendanceBtn").disabled = !$("schoolSelect").value || !deviceApproved;
+      }
+    }, error => {
+      show("attendanceResult", "دریافت موقعیت مکانی ناموفق بود: " + error.message, "err");
+      $("attendanceBtn").disabled = false;
+    }, {enableHighAccuracy:true, timeout:20000, maximumAge:0});
+  });
+})();
+
+</script>
 <script>
 'use strict';
 let schools = [];
@@ -399,38 +649,6 @@ document.addEventListener('click',e=>{
   }
   if(e.target&&e.target.id==='clearRoute') clearRoute();
 });
-
-const attendanceDemo = [
-  {name:'نمونه: معلم الف',school:'مدرسه عشایری نمونه ۱',code:'—',time:'۰۸:۱۲',distance:'۱۲۰ متر',accuracy:'۱۲ متر',status:'present'},
-  {name:'نمونه: معلم ب',school:'مدرسه عشایری نمونه ۲',code:'—',time:'۰۸:۲۶',distance:'۲٫۴ کیلومتر',accuracy:'۱۸ متر',status:'review'},
-  {name:'نمونه: معلم ج',school:'مدرسه عشایری نمونه ۳',code:'—',time:'—',distance:'—',accuracy:'—',status:'absent'}
-];
-const attendanceStatusLabels={present:'اعلام حضور',review:'نیازمند بررسی',absent:'ثبت‌نشده'};
-function renderAttendance(){
-  const body=document.getElementById('attendanceRows');
-  if(!body)return;
-  const status=document.getElementById('attendanceStatus').value;
-  const q=document.getElementById('attendanceSearch').value.trim().toLocaleLowerCase('fa');
-  const rows=attendanceDemo.filter(x=>(status==='all'||x.status===status)&&[x.name,x.school,x.code].some(v=>v.toLocaleLowerCase('fa').includes(q)));
-  body.innerHTML=rows.map((x,i)=>`<tr><td>${i+1}</td><td>${x.name}</td><td>${x.school}</td><td>${x.code}</td><td>${x.time}</td><td>${x.distance}</td><td>${x.accuracy}</td><td><span class="attendance-status ${x.status}">${attendanceStatusLabels[x.status]}</span></td></tr>`).join('')||'<tr><td colspan="8" style="text-align:center;padding:24px;color:#667085">موردی مطابق فیلتر پیدا نشد.</td></tr>';
-  document.getElementById('attendanceResultCount').textContent=`${rows.length} ردیف نمونه از ${attendanceDemo.length} ردیف نمایشی`;
-  document.getElementById('attTotal').textContent='—';
-  document.getElementById('attPresent').textContent='—';
-  document.getElementById('attReview').textContent='—';
-  document.getElementById('attAbsent').textContent='—';
-}
-document.getElementById('attendanceStatus').addEventListener('change',renderAttendance);
-document.getElementById('attendanceSearch').addEventListener('input',renderAttendance);
-document.getElementById('attendanceDate').value=new Date().toISOString().slice(0,10);
-document.getElementById('attendanceExport').addEventListener('click',()=>{
-  const header=['نام معلم','مدرسه','کد پرسنلی','ساعت ثبت','فاصله تا مدرسه','دقت GPS','وضعیت'];
-  const rows=attendanceDemo.map(x=>[x.name,x.school,x.code,x.time,x.distance,x.accuracy,attendanceStatusLabels[x.status]]);
-  const csv='\\uFEFF'+[header,...rows].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\\n');
-  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
-  const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='attendance-preview.csv';a.click();URL.revokeObjectURL(url);
-});
-renderAttendance();
-
 function activateTab(button) {
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b===button));
   document.querySelectorAll('.tab-content').forEach(panel=>panel.classList.toggle('active',panel.id===button.dataset.tab));
@@ -452,7 +670,7 @@ document.querySelectorAll('.tab-btn').forEach(button=>{
   });
 });
 function saveTabOrder(){localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(','));}
-function restoreTabOrder(){const bar=document.querySelector('.tabbar');const saved=(localStorage.getItem('atlasTabOrder')||'').split(',').filter(Boolean);const ordered=new Set();saved.forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b){bar.appendChild(b);ordered.add(id);}});bar.querySelectorAll('.tab-btn').forEach(b=>{if(!ordered.has(b.dataset.tab))bar.appendChild(b);});}
+function restoreTabOrder(){const saved=localStorage.getItem('atlasTabOrder');if(!saved)return;const bar=document.querySelector('.tabbar');saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});}
 document.querySelectorAll('.tab-move [data-move]').forEach(control=>control.addEventListener('click',e=>{
   e.stopPropagation();const tab=control.closest('.tab-btn');const dir=control.dataset.move;const sibling=dir==='left'?tab.previousElementSibling:tab.nextElementSibling;
   if(!sibling||!sibling.classList.contains('tab-btn'))return;
