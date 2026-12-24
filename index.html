@@ -58,8 +58,7 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .tabbar{display:flex;gap:7px;flex-wrap:wrap;padding:10px 12px 0;background:#f4f6f8}
 .tab-btn{border:1px solid #cbd5df;background:#fff;color:#173b57;border-radius:9px;padding:10px 16px;font:inherit;font-size:13px;cursor:pointer}
 .tab-btn.active{background:#173b57;color:#fff;border-color:#173b57}
-.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tab-btn.active 
-.tab-content{display:none}.tab-content.active{display:block}
+.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tabbar{position:relative;z-index:20;isolation:isolate}.tab-btn{pointer-events:auto;touch-action:pan-y}.tab-content{position:relative;z-index:1}.tab-content.active{display:block}
 .stats-page{padding:14px;height:calc(100vh - 145px);overflow:auto}
 .stats-page .stats-panel{max-width:900px;margin:0 auto;padding:18px}
 .stats-page .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -375,23 +374,35 @@ async function loadSchools() {
     const response=await fetch('./schools-v3.json');
     if(!response.ok) throw new Error('HTTP '+response.status);
     const data=await response.json();
-    // Match the actual schools-v3.json schema (flat fields).
-    schools=(data.schools||[]).map(x=>({
-      name:x.school_name,
-      code:String(x.school_code??''),
-      manager:x.teacher_name,
-      personnelCode:String(x.personnel_code??''),
-      phone:String(x.phone??''),
-      guide:x.supervisor,
-      classrooms:x.classes,
-      girls:x.girls,
-      boys:x.boys,
-      total:x.students,
-      facility:x.space_type,
-      gis:(Number.isFinite(Number(x.latitude))&&Number.isFinite(Number(x.longitude)))?`${x.latitude}, ${x.longitude}`:'',
-      lat:Number(x.latitude),
-      lon:Number(x.longitude)
-    })).filter(x=>x.name);
+    // Normalize both flat and nested student-count schemas.
+    const pick=(obj,keys)=>{for(const k of keys){if(obj&&obj[k]!==undefined&&obj[k]!==null&&obj[k]!=='')return obj[k];}return undefined;};
+    const numeric=(v)=>{
+      if(v&&typeof v==='object') v=pick(v,['count','value','total','number','تعداد']);
+      const n=Number(String(v??'').replace(/[٬,]/g,'').trim());
+      return Number.isFinite(n)?n:0;
+    };
+    schools=(data.schools||[]).map(x=>{
+      const st=x.students&&typeof x.students==='object'?x.students:{};
+      const girls=pick(x,['girls','female_students','female'])??pick(st,['girls','girl','female','female_count','دختر','دانش آموز دختر']);
+      const boys=pick(x,['boys','male_students','male'])??pick(st,['boys','boy','male','male_count','پسر','دانش آموز پسر']);
+      const rawTotal=pick(x,['total_students','student_total','students_count'])??pick(st,['total','sum','count','جمع','مجموع']);
+      const total=rawTotal!==undefined?numeric(rawTotal):(numeric(girls)+numeric(boys));
+      const lat=Number(pick(x,['latitude','lat','y']));
+      const lon=Number(pick(x,['longitude','lon','lng','x']));
+      return {
+        name:pick(x,['school_name','name']),
+        code:String(pick(x,['school_code','code'])??''),
+        manager:pick(x,['teacher_name','manager','teacher']),
+        personnelCode:String(pick(x,['personnel_code','teacher_code','personnelCode'])??''),
+        phone:String(pick(x,['phone','teacher_phone','mobile'])??''),
+        guide:pick(x,['supervisor','guide','supervisor_name']),
+        classrooms:numeric(pick(x,['classes','classrooms','class_count'])),
+        girls:numeric(girls), boys:numeric(boys), total,
+        facility:pick(x,['space_type','facility','building_type']),
+        gis:(Number.isFinite(lat)&&Number.isFinite(lon))?`${lat}, ${lon}`:'',
+        lat, lon
+      };
+    }).filter(x=>x.name);
     if(schools.length!==79) throw new Error('Expected 79 records, got '+schools.length);
     render();
     updateStats();
@@ -424,7 +435,6 @@ function activateTab(button) {
   },180);
 }
 document.querySelectorAll('.tab-btn').forEach(button=>{
-  button.addEventListener('click',e=>{if(e.target.closest('[data-move]'))return;activateTab(button);});
   button.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',button.dataset.tab);e.dataTransfer.effectAllowed='move';button.classList.add('dragging');});
   button.addEventListener('dragend',()=>{button.classList.remove('dragging');document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('drag-over'));});
   button.addEventListener('dragover',e=>{e.preventDefault();button.classList.add('drag-over');});
@@ -436,6 +446,14 @@ document.querySelectorAll('.tab-btn').forEach(button=>{
     saveTabOrder();
   });
 });
+// Delegate tab activation at document level so it works consistently with mouse,
+// touch-generated clicks, and after tabs are reordered in the DOM.
+document.addEventListener('click',e=>{
+  const button=e.target && e.target.closest ? e.target.closest('.tab-btn[data-tab]') : null;
+  if(!button || e.target.closest('[data-move]')) return;
+  e.preventDefault();
+  activateTab(button);
+},true);
 function saveTabOrder(){localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(','));}
 function restoreTabOrder(){const saved=localStorage.getItem('atlasTabOrder');if(!saved)return;const bar=document.querySelector('.tabbar');saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});}
 restoreTabOrder();
