@@ -86,52 +86,19 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .attendance-table th{background:#edf3f7;color:#173b57}
 @media(max-width:760px){.attendance-page{height:calc(100vh - 145px)}.attendance-inline{align-items:stretch;flex-direction:column}.attendance-inline button{width:100%}}
 
-.admin-card{max-width:1100px}
-.admin-report-toolbar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:18px 0}
-.admin-report-toolbar label{margin:0 0 6px}
-.admin-report-toolbar input{max-width:190px}
-.admin-summary{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:10px;margin:14px 0}
-.admin-summary-card{background:#f4f7f9;border:1px solid #e1e7ec;border-radius:10px;padding:14px}
-.admin-summary-card span{display:block;color:#667085;font-size:12px;margin-bottom:7px}
-.admin-summary-card strong{font-size:24px;color:#173b57}
-.admin-summary-card.present strong{color:#087b55}
-.admin-summary-card.absent strong{color:#b42318}
-.admin-progress-wrap{margin:16px 0 22px}
-.admin-progress-heading{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-bottom:8px}
-.admin-progress{height:13px;border-radius:20px;background:#e8edf1;overflow:hidden}
-.admin-progress>div{height:100%;width:0;background:#159568;border-radius:20px;transition:width .2s}
-.admin-report-section{margin-top:22px}
-.admin-report-section h3{font-size:15px;color:#173b57;margin:0}
-.admin-section-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.download-btn{background:#087b55!important}
-.admin-table{border-collapse:collapse;width:100%;min-width:570px;font-size:12px}
-.admin-table th,.admin-table td{border:1px solid #dce2e8;padding:9px;text-align:right;vertical-align:middle}
-.admin-table th{background:#edf3f7;color:#173b57}
-.admin-table-wrap{overflow:auto;border-radius:9px}
-.status-pill{display:inline-block;border-radius:30px;padding:4px 9px;font-size:11px;white-space:nowrap}
-.status-present{background:#e7f6ee;color:#087b55}
-.status-absent{background:#fff0ef;color:#b42318}
-.status-review{background:#fff7e6;color:#9a6700}
-.status-outside{background:#f2edff;color:#6941c6}
-.supervisor-list{display:grid;gap:9px}
-.supervisor-item{border:1px solid #dce2e8;border-radius:10px;background:#fff;overflow:hidden}
-.supervisor-item summary{cursor:pointer;list-style:none;padding:13px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.supervisor-item summary::-webkit-details-marker{display:none}
-.supervisor-item summary strong{color:#173b57}
-.supervisor-meta{font-size:12px;color:#667085}
-.supervisor-detail{padding:0 12px 12px}
-.supervisor-detail .admin-table-wrap{margin-top:8px}
-.supervisor-download{margin-top:10px!important;background:#087b55!important}
-.roster-import{margin-top:18px;border-top:1px solid #e5e9ee;padding-top:12px}
-.roster-import summary{cursor:pointer;color:#475467;font-size:12px}
-.roster-import input[type=file]{margin-top:8px}
-@media(max-width:650px){.admin-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-section-heading{align-items:flex-start;flex-direction:column}.admin-report-toolbar{align-items:stretch;flex-direction:column}.admin-report-toolbar input{max-width:none}}
+#monitorSummary .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0}
+.monitor-table{border-collapse:collapse;width:100%;font-size:12px;min-width:620px;margin:10px 0}
+.monitor-table th,.monitor-table td{border:1px solid #dce2e8;padding:8px;text-align:right;vertical-align:top}
+.monitor-table th{background:#edf3f7;color:#173b57}
+.monitor-badge{display:inline-block;padding:3px 7px;border-radius:6px;background:#eef2f6;color:#344054;white-space:nowrap}
+.monitor-badge.ok{background:#e8f6ef;color:#087b55}.monitor-badge.warn{background:#fff4df;color:#9a6700}.monitor-badge.bad{background:#fdecec;color:#b42318}
 </style></head><body>
 <header><h1>اطلس مدارس عشایری شهرستان شیروان</h1><div class="sub">نمایش موقعیت مکانی و پرونده اطلاعاتی مدارس عشایری شهرستان شیروان</div></header>
 <nav class="tabbar" aria-label="بخش‌های اطلس">
 <button type="button" class="tab-btn active" data-tab="mapTab" draggable="true">نقشه مدارس <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 <button type="button" class="tab-btn" data-tab="statsTab" draggable="true">پنل آماری <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 <button type="button" class="tab-btn" data-tab="attendanceTab" draggable="true">حضور و غیاب <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
+<button type="button" class="tab-btn" data-tab="monitorTab" draggable="true">پایش حضور <span class="tab-move"><span role="button" tabindex="0" data-move="right" aria-label="انتقال تب به راست">◀</span><span role="button" tabindex="0" data-move="left" aria-label="انتقال تب به چپ">▶</span></span></button>
 </nav>
 <section id="mapTab" class="tab-content active">
 <div class="layout"><aside class="panel"><div class="stat">تعداد مدارس: <span id="count">در حال بارگذاری...</span></div>
@@ -172,48 +139,43 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
     <div id="attStatus" class="attendance-status" role="status" aria-live="polite"></div>
   </div>
 
-  <div class="attendance-card admin-card">
-    <h2>گزارش حضور معلمان</h2>
-    <p class="attendance-help">رمز مدیریتی را وارد کنید تا آمار و فهرست حضور معلمان نمایش داده شود.</p>
-    <label for="attAdminToken">رمز مدیریتی</label>
-    <div class="attendance-inline">
-      <input id="attAdminToken" type="password" autocomplete="off" placeholder="رمز مدیریتی">
-      <button type="button" id="adminLoginBtn">ورود و نمایش گزارش</button>
-    </div>
-    <div id="adminStatus" class="attendance-status" role="status" aria-live="polite"></div>
-
-    <details id="rosterImportDetails" class="roster-import">
-      <summary>بارگذاری اولیه یا به‌روزرسانی فهرست مدارس و معلمان</summary>
-      <p class="attendance-help">این کار فقط برای بارگذاری اولیه یا زمانی است که فایل اطلاعات تغییر کرده باشد. فایل در پایگاه داده امن ثبت می‌شود و نباید در GitHub قرار بگیرد.</p>
-      <label for="rosterFile">فایل فهرست خصوصی (JSON)</label>
-      <input id="rosterFile" type="file" accept=".json,application/json">
-      <button type="button" id="rosterImportBtn">ثبت فهرست در سامانه</button>
-      <div id="rosterImportStatus" class="attendance-status" role="status" aria-live="polite"></div>
-    </details>
-
-    <div id="adminDashboard" hidden>
-      <div class="admin-report-toolbar">
-        <label for="adminReportDate">تاریخ گزارش</label>
-        <input id="adminReportDate" type="date">
-        <button type="button" id="adminRefreshBtn">به‌روزرسانی گزارش</button>
-      </div>
-      <div id="adminSummary" class="admin-summary"></div>
-      <div class="admin-progress-wrap">
-        <div class="admin-progress-heading"><strong>درصد ثبت حضور کل شهرستان</strong><strong id="adminPercent">—</strong></div>
-        <div class="admin-progress"><div id="adminProgressBar"></div></div>
-      </div>
-      <div class="admin-report-section">
-        <div class="admin-section-heading">
-          <h3>فهرست همه معلمان</h3>
-          <button type="button" id="adminDownloadAll" class="download-btn">دانلود فایل اکسل</button>
-        </div>
-        <div id="adminTeacherList"></div>
-      </div>
-      <div class="admin-report-section">
-        <h3>گزارش به تفکیک راهبر</h3>
-        <div id="adminSupervisors"></div>
-      </div>
-    </div>
+</section>
+<section id="monitorTab" class="tab-content attendance-page">
+  <div class="attendance-card">
+    <h2>پایش و گزارش حضور و غیاب شهرستان</h2>
+    <p class="attendance-help">ابتدا فایل اطلاعات مدارس را یک‌بار از دستگاه خود وارد کنید. فایل فقط با رمز مدیریتی به پایگاه داده منتقل می‌شود و در مخزن عمومی سایت قرار نمی‌گیرد.</p>
+    <label for="attAdminToken">رمز مدیریتی سرور</label>
+    <input id="attAdminToken" type="password" autocomplete="off" placeholder="رمز مدیریتی را وارد کنید">
+    <label for="rosterFile">فایل اطلاعات مدارس (JSON)</label>
+    <input id="rosterFile" type="file" accept=".json,application/json">
+    <button type="button" id="rosterImportBtn">ثبت یا به‌روزرسانی فهرست مدارس و معلمان</button>
+    <div id="rosterImportStatus" class="attendance-status" role="status" aria-live="polite"></div>
+  </div>
+  <div class="attendance-card">
+    <h2>گزارش روزانه حضور</h2>
+    <label for="monitorDate">تاریخ گزارش</label>
+    <input id="monitorDate" type="date">
+    <button type="button" id="monitorRefreshBtn">دریافت گزارش</button>
+    <button type="button" id="monitorExportBtn" style="margin-right:6px;background:#176b87">دریافت فایل CSV گزارش</button>
+    <div id="monitorStatus" class="attendance-status" role="status" aria-live="polite"></div>
+    <div id="monitorSummary"></div>
+    <h3>گزارش تفکیکی راهبران</h3>
+    <div id="monitorSupervisors"></div>
+    <h3>فهرست معلمان شهرستان</h3>
+    <label for="monitorSupervisorFilter">فیلتر راهبر</label>
+    <select id="monitorSupervisorFilter"><option value="">همه راهبران</option></select>
+    <label for="monitorSchoolFilter">فیلتر مدرسه</label>
+    <select id="monitorSchoolFilter"><option value="">همه مدارس</option></select>
+    <label for="monitorTeacherSearch">جست‌وجوی نام یا کد پرسنلی</label>
+    <input id="monitorTeacherSearch" type="search" placeholder="نام معلم یا کد پرسنلی">
+    <div id="monitorTeachers"></div>
+  </div>
+  <div class="attendance-card">
+    <h2>گزارش شناسه‌های مرورگر مشترک</h2>
+    <p class="attendance-help">شناسه‌هایی که برای بیش از یک کد پرسنلی ثبت حضور داشته‌اند.</p>
+    <button type="button" id="attSharedBtn">نمایش گزارش</button>
+    <div id="attSharedStatus" class="attendance-status" role="status" aria-live="polite"></div>
+    <div id="attSharedReport"></div>
   </div>
 </section>
 <script>
@@ -520,126 +482,79 @@ attSubmitBtn.addEventListener('click',async()=>{
     attSubmitBtn.disabled=!attSchoolSelect.value;
   },{enableHighAccuracy:true,timeout:20000,maximumAge:30000});
 });
-
-let adminToken = "";
-let adminReportData = null;
-const adminStatus = document.getElementById('adminStatus');
-const adminDashboard = document.getElementById('adminDashboard');
-const adminDateInput = document.getElementById('adminReportDate');
-
-function localDateValue(){
-  const d=new Date();
-  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-}
-adminDateInput.value=localDateValue();
-
-function attendanceStatusLabel(status){
-  if(status==='present') return ['ثبت حضور','status-present'];
-  if(status==='review') return ['ثبت شده؛ نیازمند بررسی','status-review'];
-  if(status==='outside_radius') return ['خارج از محدوده','status-outside'];
-  if(status==='not_registered') return ['ثبت‌نکرده','status-absent'];
-  return ['ثبت شده','status-present'];
-}
-function statusBadge(status){
-  const [label,cls]=attendanceStatusLabel(status);
-  return '<span class="status-pill '+cls+'">'+esc(label)+'</span>';
-}
-function teacherTable(list){
-  if(!list.length) return '<p class="attendance-help">موردی برای نمایش وجود ندارد.</p>';
-  const rows=list.map(t=>'<tr><td>'+esc(t.teacher_name)+'</td><td>'+esc(t.personnel_code)+'</td><td>'+
-    esc((t.schools||[]).map(s=>s.school_name).join('، '))+'</td><td>'+statusBadge(t.status)+'</td><td>'+
-    esc((t.attendance||[]).map(a=>String(a.recorded_at||'').slice(11,16)).join('، ')||'—')+'</td></tr>').join('');
-  return '<div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>نام معلم</th><th>کد پرسنلی</th><th>مدرسه</th><th>وضعیت</th><th>ساعت ثبت</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
-}
-function renderAdminReport(data){
-  adminReportData=data;
-  const x=data.summary;
-  document.getElementById('adminSummary').innerHTML=
-    '<div class="admin-summary-card"><span>کل معلمان</span><strong>'+Number(x.total).toLocaleString('fa-IR')+'</strong></div>'+
-    '<div class="admin-summary-card present"><span>ثبت‌کننده</span><strong>'+Number(x.registered).toLocaleString('fa-IR')+'</strong></div>'+
-    '<div class="admin-summary-card absent"><span>ثبت‌نکرده</span><strong>'+Number(x.not_registered).toLocaleString('fa-IR')+'</strong></div>'+
-    '<div class="admin-summary-card"><span>درصد ثبت</span><strong>'+Number(x.percent).toLocaleString('fa-IR')+'٪</strong></div>';
-  document.getElementById('adminPercent').textContent=Number(x.percent).toLocaleString('fa-IR')+'٪';
-  document.getElementById('adminProgressBar').style.width=Math.max(0,Math.min(100,Number(x.percent)))+'%';
-  document.getElementById('adminTeacherList').innerHTML=teacherTable(data.teachers||[]);
-  const supervisors=data.supervisors||[];
-  document.getElementById('adminSupervisors').innerHTML='<div class="supervisor-list">'+supervisors.map((g,i)=>
-    '<details class="supervisor-item"><summary><strong>'+esc(g.supervisor_name)+'</strong><span class="supervisor-meta">'+
-    Number(g.total).toLocaleString('fa-IR')+' معلم · '+Number(g.registered).toLocaleString('fa-IR')+
-    ' ثبت حضور · '+Number(g.not_registered).toLocaleString('fa-IR')+' ثبت‌نکرده · <b>'+Number(g.percent).toLocaleString('fa-IR')+'٪</b></span></summary>'+
-    '<div class="supervisor-detail">'+teacherTable(g.teachers||[])+'<button type="button" class="supervisor-download" data-export-supervisor="'+i+'">دانلود گزارش این راهبر</button></div></details>'
-  ).join('')+'</div>';
-  adminDashboard.hidden=false;
-  adminStatus.textContent='گزارش تاریخ '+data.date+' با موفقیت دریافت شد.';
-}
-async function loadAdminReport(){
-  if(!adminToken){adminStatus.textContent='ابتدا رمز مدیریتی را وارد کنید.';return;}
-  adminStatus.textContent='در حال دریافت گزارش...';
+document.getElementById('attSharedBtn').addEventListener('click',async()=>{
+  const token=document.getElementById('attAdminToken').value.trim();
+  const status=document.getElementById('attSharedStatus');
+  const report=document.getElementById('attSharedReport');
+  if(!token){status.textContent='رمز مدیریتی را وارد کنید.';return;}
+  status.textContent='در حال دریافت گزارش...';report.innerHTML='';
   try{
-    const date=adminDateInput.value||localDateValue();
-    const data=await attendanceApi('/api/admin/attendance/report?date='+encodeURIComponent(date),{
-      headers:{Authorization:'Bearer '+adminToken}
-    });
-    renderAdminReport(data);
-  }catch(e){
-    adminDashboard.hidden=true;
-    adminStatus.textContent=e.message;
-    if(e.message.includes('فهرست مدارس و معلمان هنوز')) document.getElementById('rosterImportDetails').open=true;
-  }
-}
-document.getElementById('adminLoginBtn').addEventListener('click',async()=>{
-  adminToken=document.getElementById('attAdminToken').value.trim();
-  if(!adminToken){adminStatus.textContent='رمز مدیریتی را وارد کنید.';return;}
-  await loadAdminReport();
+    const data=await attendanceApi('/api/admin/devices/shared',{headers:{Authorization:'Bearer '+token}});
+    const records=data.records||[];
+    if(!records.length){status.textContent='شناسه مرورگر مشترکی در سوابق حضور ثبت نشده است.';return;}
+    const grouped=new Map();
+    records.forEach(r=>{if(!grouped.has(r.device_id))grouped.set(r.device_id,[]);grouped.get(r.device_id).push(r);});
+    let table='<div class="attendance-table-wrap"><table class="attendance-table"><thead><tr><th>شناسه مرورگر</th><th>کد پرسنلی</th><th>نام معلم</th><th>مدرسه</th></tr></thead><tbody>';
+    for(const [deviceId,people] of grouped){
+      people.forEach((p,i)=>{table+='<tr>'+(i===0?'<td rowspan="'+people.length+'">'+esc(deviceId)+'</td>':'')+'<td>'+esc(p.personnel_code)+'</td><td>'+esc(p.teacher_name)+'</td><td>'+esc(p.school_names)+'</td></tr>';});
+    }
+    report.innerHTML=table+'</tbody></table></div>';
+    status.textContent='تعداد شناسه‌های مشترک: '+grouped.size.toLocaleString('fa-IR');
+  }catch(e){status.textContent=e.message;}
 });
-document.getElementById('attAdminToken').addEventListener('keydown',e=>{
-  if(e.key==='Enter') document.getElementById('adminLoginBtn').click();
-});
-document.getElementById('adminRefreshBtn').addEventListener('click',loadAdminReport);
-adminDateInput.addEventListener('change',loadAdminReport);
 
+
+// پنل پایش شهرستان و گزارش تفکیکی راهبران
+const monitorDate=document.getElementById('monitorDate');
+const todayLocal=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);};
+monitorDate.value=todayLocal();
+let monitorData=null;
+const tokenValue=()=>document.getElementById('attAdminToken').value.trim();
+const adminHeaders=()=>({Authorization:'Bearer '+tokenValue()});
+const statusLabel=s=>({present:'ثبت حضور',review:'نیازمند بررسی',outside_radius:'خارج از محدوده',not_registered:'ثبت‌نکرده',registered:'ثبت‌شده'}[s]||s);
+const badgeClass=s=>s==='present'?'ok':s==='not_registered'?'bad':'warn';
 document.getElementById('rosterImportBtn').addEventListener('click',async()=>{
-  const file=document.getElementById('rosterFile').files[0];
-  const box=document.getElementById('rosterImportStatus');
-  if(!adminToken){box.textContent='ابتدا با رمز مدیریتی وارد شوید.';return;}
-  if(!file){box.textContent='ابتدا فایل JSON فهرست را انتخاب کنید.';return;}
-  box.textContent='در حال بررسی و ثبت فهرست...';
-  try{
-    const roster=JSON.parse(await file.text());
-    const result=await attendanceApi('/api/admin/roster/import',{
-      method:'POST',
-      headers:{Authorization:'Bearer '+adminToken},
-      body:JSON.stringify(roster)
-    });
-    box.textContent=result.message+' ('+result.schools+' مدرسه، '+result.teachers+' معلم)';
-    await loadAdminReport();
-  }catch(e){box.textContent=e.message;}
+ const file=document.getElementById('rosterFile').files[0],status=document.getElementById('rosterImportStatus'),token=tokenValue();
+ if(!token){status.textContent='رمز مدیریتی را وارد کنید.';return;} if(!file){status.textContent='فایل JSON اطلاعات مدارس را انتخاب کنید.';return;}
+ status.textContent='در حال بررسی و ارسال فهرست...';
+ try{const roster=JSON.parse(await file.text());const data=await attendanceApi('/api/admin/roster/import',{method:'POST',headers:adminHeaders(),body:JSON.stringify(roster)});status.textContent=data.message+' | مدارس: '+data.schools+'، معلمان یکتا: '+data.teachers+'، راهبران: '+data.supervisors;}
+ catch(e){status.textContent=e.message;}
 });
-
-function csvCell(value){return '"'+String(value??'').replace(/"/g,'""')+'"';}
-function downloadTeacherCsv(filename,list){
-  const rows=[['نام معلم','کد پرسنلی','مدارس','وضعیت','ساعت ثبت']];
-  for(const t of list||[]){
-    const label=attendanceStatusLabel(t.status)[0];
-    rows.push([t.teacher_name,t.personnel_code,(t.schools||[]).map(s=>s.school_name).join('، '),label,
-      (t.attendance||[]).map(a=>a.recorded_at).join('؛ ')]);
-  }
-  const csv='\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
-  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');a.href=url;a.download=filename;a.click();
-  setTimeout(()=>URL.revokeObjectURL(url),1000);
+function renderMonitor(){
+ if(!monitorData)return;
+ const supFilter=document.getElementById('monitorSupervisorFilter').value;
+ const schoolFilter=document.getElementById('monitorSchoolFilter').value;
+ const q=document.getElementById('monitorTeacherSearch').value.trim().toLocaleLowerCase();
+ const list=monitorData.teachers.filter(t=>(!supFilter||t.supervisors.includes(supFilter))&&(!schoolFilter||t.schools.some(s=>s.school_code===schoolFilter))&&(!q||(t.teacher_name+' '+t.personnel_code).toLocaleLowerCase().includes(q)));
+ let rows=list.map(t=>'<tr><td>'+esc(t.teacher_name)+'</td><td>'+esc(t.personnel_code)+'</td><td>'+esc(t.supervisors.join('، '))+'</td><td>'+esc(t.schools.map(s=>s.school_name).join('، '))+'</td><td><span class="monitor-badge '+badgeClass(t.status)+'">'+statusLabel(t.status)+'</span></td><td>'+esc(t.attendance.map(a=>statusLabel(a.status)+' ('+a.recorded_at+')').join('؛ ')||'—')+'</td></tr>').join('');
+ document.getElementById('monitorTeachers').innerHTML='<div class="attendance-table-wrap"><table class="monitor-table"><thead><tr><th>نام معلم</th><th>کد پرسنلی</th><th>راهبر</th><th>مدرسه(ها)</th><th>وضعیت</th><th>جزئیات ثبت</th></tr></thead><tbody>'+rows+'</tbody></table></div><div class="attendance-status">تعداد افراد مطابق فیلتر: '+list.length.toLocaleString('fa-IR')+'</div>';
 }
-document.getElementById('adminDownloadAll').addEventListener('click',()=>{
-  if(adminReportData) downloadTeacherCsv('گزارش-کلی-حضور-'+adminReportData.date+'.csv',adminReportData.teachers);
+document.getElementById('monitorRefreshBtn').addEventListener('click',async()=>{
+ const status=document.getElementById('monitorStatus'),token=tokenValue();if(!token){status.textContent='ابتدا رمز مدیریتی را وارد کنید.';return;}
+ const date=monitorDate.value;if(!date){status.textContent='تاریخ گزارش را انتخاب کنید.';return;}
+ status.textContent='در حال دریافت اطلاعات از پایگاه داده...';
+ try{
+  monitorData=await attendanceApi('/api/admin/attendance/report?date='+encodeURIComponent(date),{headers:adminHeaders()});
+  const x=monitorData.summary;
+  document.getElementById('monitorSummary').innerHTML='<div class="stats-grid"><div class="stat-card"><span>کل معلمان یکتا</span><strong>'+x.total+'</strong></div><div class="stat-card"><span>ثبت‌کرده</span><strong>'+x.registered+'</strong></div><div class="stat-card"><span>ثبت‌نکرده</span><strong>'+x.not_registered+'</strong></div><div class="stat-card"><span>درصد ثبت حضور</span><strong>'+x.percent+'٪</strong></div></div>';
+  document.getElementById('monitorSupervisorFilter').innerHTML='<option value="">همه راهبران</option>'+monitorData.supervisors.map(s=>'<option value="'+esc(s.supervisor_name)+'">'+esc(s.supervisor_name)+'</option>').join('');
+  const schoolMap=new Map();monitorData.teachers.forEach(t=>t.schools.forEach(s=>schoolMap.set(s.school_code,s.school_name)));
+  document.getElementById('monitorSchoolFilter').innerHTML='<option value="">همه مدارس</option>'+[...schoolMap].sort((a,b)=>a[1].localeCompare(b[1],'fa')).map(([c,n])=>'<option value="'+esc(c)+'">'+esc(n)+'</option>').join('');
+  document.getElementById('monitorSupervisors').innerHTML='<div class="attendance-table-wrap"><table class="monitor-table"><thead><tr><th>راهبر</th><th>کل معلمان</th><th>ثبت‌کرده</th><th>ثبت‌نکرده</th><th>درصد ثبت</th><th>اسامی ثبت‌نکرده‌ها</th></tr></thead><tbody>'+monitorData.supervisors.map(s=>'<tr><td>'+esc(s.supervisor_name)+'</td><td>'+s.total+'</td><td>'+s.registered+'</td><td>'+s.not_registered+'</td><td>'+ (s.total?Math.round(s.registered*100/s.total):0)+'٪</td><td>'+esc(s.teachers.filter(t=>t.status==='not_registered').map(t=>t.teacher_name+' ('+t.personnel_code+')').join('، ')||'—')+'</td></tr>').join('')+'</tbody></table></div>';
+  status.textContent='گزارش روز '+date+' از پایگاه داده دریافت شد.';renderMonitor();
+ }catch(e){status.textContent=e.message;}
 });
-document.getElementById('adminSupervisors').addEventListener('click',e=>{
-  const btn=e.target.closest('[data-export-supervisor]');
-  if(!btn||!adminReportData)return;
-  const group=adminReportData.supervisors[Number(btn.dataset.exportSupervisor)];
-  if(group) downloadTeacherCsv('گزارش-'+group.supervisor_name+'-'+adminReportData.date+'.csv',group.teachers);
+document.getElementById('monitorExportBtn').addEventListener('click',()=>{
+ if(!monitorData){document.getElementById('monitorStatus').textContent='ابتدا گزارش را دریافت کنید.';return;}
+ const sup=document.getElementById('monitorSupervisorFilter').value;
+ const school=document.getElementById('monitorSchoolFilter').value;
+ const q=document.getElementById('monitorTeacherSearch').value.trim().toLocaleLowerCase();
+ const list=monitorData.teachers.filter(t=>(!sup||t.supervisors.includes(sup))&&(!school||t.schools.some(s=>s.school_code===school))&&(!q||(t.teacher_name+' '+t.personnel_code).toLocaleLowerCase().includes(q)));
+ const csv=[['نام معلم','کد پرسنلی','راهبر','مدرسه','وضعیت','زمان ثبت'] ,...list.map(t=>[t.teacher_name,t.personnel_code,t.supervisors.join('، '),t.schools.map(s=>s.school_name).join('، '),statusLabel(t.status),t.attendance.map(a=>a.recorded_at).join('؛ ')])]
+ .map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='attendance-'+monitorData.date+'.csv';a.click();URL.revokeObjectURL(url);
 });
-
+['monitorSupervisorFilter','monitorSchoolFilter','monitorTeacherSearch'].forEach(id=>document.getElementById(id).addEventListener(id==='monitorTeacherSearch'?'input':'change',renderMonitor));
 
 loadSchools();
 </script></body></html>
