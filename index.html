@@ -58,7 +58,7 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .tabbar{display:flex;gap:7px;flex-wrap:wrap;padding:10px 12px 0;background:#f4f6f8}
 .tab-btn{border:1px solid #cbd5df;background:#fff;color:#173b57;border-radius:9px;padding:10px 16px;font:inherit;font-size:13px;cursor:pointer}
 .tab-btn.active{background:#173b57;color:#fff;border-color:#173b57}
-.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tabbar{position:relative;z-index:20;isolation:isolate}.tab-btn{pointer-events:auto;touch-action:pan-y}.tab-content{position:relative;z-index:1}.tab-content.active{display:block}
+.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tabbar{position:relative;z-index:20;isolation:isolate}.tab-btn{pointer-events:auto;touch-action:pan-y}.tab-content{display:none;position:relative;z-index:1}.tab-content.active{display:block}
 .stats-page{padding:14px;height:calc(100vh - 145px);overflow:auto}
 .stats-page .stats-panel{max-width:900px;margin:0 auto;padding:18px}
 .stats-page .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -446,16 +446,26 @@ document.querySelectorAll('.tab-btn').forEach(button=>{
     saveTabOrder();
   });
 });
-// Delegate tab activation at document level so it works consistently with mouse,
-// touch-generated clicks, and after tabs are reordered in the DOM.
-document.addEventListener('click',e=>{
-  const button=e.target && e.target.closest ? e.target.closest('.tab-btn[data-tab]') : null;
-  if(!button || e.target.closest('[data-move]')) return;
-  e.preventDefault();
-  activateTab(button);
-},true);
-function saveTabOrder(){localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(','));}
-function restoreTabOrder(){const saved=localStorage.getItem('atlasTabOrder');if(!saved)return;const bar=document.querySelector('.tabbar');saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});}
+// Bind activation directly to each tab button. This remains reliable after
+// drag-and-drop reordering and works with mouse, touch-generated clicks, and keyboard.
+document.querySelectorAll('.tab-btn[data-tab]').forEach(button=>{
+  button.addEventListener('click',e=>{
+    e.preventDefault();
+    activateTab(button);
+  });
+});
+function saveTabOrder(){
+  try { localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(',')); }
+  catch(e) { console.warn('Tab order could not be saved.',e); }
+}
+function restoreTabOrder(){
+  try {
+    const saved=localStorage.getItem('atlasTabOrder');
+    if(!saved)return;
+    const bar=document.querySelector('.tabbar');
+    saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});
+  } catch(e) { console.warn('Saved tab order could not be restored.',e); }
+}
 restoreTabOrder();
 search.addEventListener('input',e=>render(e.target.value));
 document.getElementById('schoolProfile').addEventListener('click',e=>{
