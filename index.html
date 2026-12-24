@@ -349,7 +349,7 @@ function initMapIfAvailable() {
   if (!window.L || map) return;
   try {
     map=L.map('map');
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'}).addTo(map);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
     schools.filter(s=>Number.isFinite(s.lat)&&Number.isFinite(s.lon)).forEach(s=>{
       const marker=L.marker([s.lat,s.lon]).addTo(map);
       marker.bindTooltip(esc(s.name),{permanent:true,direction:'right',offset:[8,0],className:'school-label'});
@@ -376,13 +376,22 @@ async function loadSchools() {
     const response=await fetch('./schools-v3.json');
     if(!response.ok) throw new Error('HTTP '+response.status);
     const data=await response.json();
+    // Match the actual schools-v3.json schema (flat fields).
     schools=(data.schools||[]).map(x=>({
-      name:x.school_name, code:String(x.school_code??''), manager:x.manager_name,
-      personnelCode:String(x.manager_personnel_code??''), phone:String(x.manager_phone??''),
-      guide:x.educational_guide, classrooms:x.classrooms,
-      girls:x.students?.girls, boys:x.students?.boys, total:x.students?.total,
-      facility:x.facility_type, gis:x.GIS,
-      lat:Number(x.location?.latitude), lon:Number(x.location?.longitude)
+      name:x.school_name,
+      code:String(x.school_code??''),
+      manager:x.teacher_name,
+      personnelCode:String(x.personnel_code??''),
+      phone:String(x.phone??''),
+      guide:x.supervisor,
+      classrooms:x.classes,
+      girls:x.girls,
+      boys:x.boys,
+      total:x.students,
+      facility:x.space_type,
+      gis:(Number.isFinite(Number(x.latitude))&&Number.isFinite(Number(x.longitude)))?`${x.latitude}, ${x.longitude}`:'',
+      lat:Number(x.latitude),
+      lon:Number(x.longitude)
     })).filter(x=>x.name);
     if(schools.length!==79) throw new Error('Expected 79 records, got '+schools.length);
     render();
