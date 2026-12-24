@@ -1,1666 +1,1881 @@
 {
-  "title": "اطلس مدارس عشایری شهرستان شیروان",
-  "version": 3,
-  "count": 79,
+  "version": 1,
+  "source": "atlasv8(3).xlsx",
+  "generated_at": "2026-12-24",
   "schools": [
     {
-      "row": 1,
-      "school_code": 40978838,
+      "supervisor": "جلال عدالت",
+      "school_code": "40978838",
       "school_name": "شهید مهدی اصغرزاده",
-      "manager_name": "سهیل قربان پور",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 1,
-        "total": 2
-      },
-      "GIS": "38.184303, 56.372139",
-      "location": {
-        "latitude": 38.184303,
-        "longitude": 56.372139
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030383",
-      "manager_phone": "09929608016"
+      "teacher_name": "سهیل قربان پور",
+      "personnel_code": "21030383",
+      "phone": "09929608016",
+      "latitude": 38.184303,
+      "longitude": 56.372139,
+      "classes": 1,
+      "girls": 1,
+      "boys": 1,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 2,
-      "school_code": 53732901,
+      "supervisor": "جلال عدالت",
+      "school_code": "53732901",
       "school_name": "کاوانلو تیره 1",
-      "manager_name": "جواد محمدی",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 6,
-        "total": 13
-      },
-      "GIS": "37.808056, 56.881583",
-      "location": {
-        "latitude": 37.808056,
-        "longitude": 56.881583
-      },
-      "facility_type": "ساختنمان آجری سیمانی",
-      "manager_personnel_code": "21000426",
-      "manager_phone": "09038533964"
+      "teacher_name": "جواد محمدی",
+      "personnel_code": "21000426",
+      "phone": "09038533964",
+      "latitude": 37.808056,
+      "longitude": 56.881583,
+      "classes": 1,
+      "girls": 7,
+      "boys": 6,
+      "students": 13,
+      "space_type": "ساختنمان آجری سیمانی"
     },
     {
-      "row": 3,
-      "school_code": 53733101,
+      "supervisor": "جلال عدالت",
+      "school_code": "53733101",
       "school_name": "کاوانلو تیره 2",
-      "manager_name": "ولی امامی",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 2,
-        "total": 4
-      },
-      "GIS": "37.741813, 56.926134",
-      "location": {
-        "latitude": 37.741813,
-        "longitude": 56.926134
-      },
-      "facility_type": "ساختنمان آجری سیمانی",
-      "manager_personnel_code": "96135764",
-      "manager_phone": "09158893451"
+      "teacher_name": "ولی امامی",
+      "personnel_code": "96135764",
+      "phone": "09158893451",
+      "latitude": 37.741813,
+      "longitude": 56.926134,
+      "classes": 1,
+      "girls": 2,
+      "boys": 2,
+      "students": 4,
+      "space_type": "ساختنمان آجری سیمانی"
     },
     {
-      "row": 4,
-      "school_code": 53747008,
+      "supervisor": "جلال عدالت",
+      "school_code": "53747008",
       "school_name": "عشایری ملوانلو تیره 4",
-      "manager_name": "ابوالحسن صابر ورگ",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 0,
-        "total": 4
-      },
-      "GIS": "37.712557, 57.009603",
-      "location": {
-        "latitude": 37.712557,
-        "longitude": 57.009603
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "11811828",
-      "manager_phone": "09394333500"
+      "teacher_name": "ابوالحسن صابر ورگ",
+      "personnel_code": "11811828",
+      "phone": "09394333500",
+      "latitude": 37.712557,
+      "longitude": 57.009603,
+      "classes": 1,
+      "girls": 4,
+      "boys": 0,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 5,
-      "school_code": 53747103,
+      "supervisor": "جلال عدالت",
+      "school_code": "53747103",
       "school_name": "عشایری ملوانلو تیره 3",
-      "manager_name": "محمدعلی گلدی پور",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 1,
-        "total": 1
-      },
-      "GIS": "37.709574, 57.022520",
-      "location": {
-        "latitude": 37.709574,
-        "longitude": 57.02252
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "32091353",
-      "manager_phone": "09376122151"
+      "teacher_name": "محمدعلی گلدی پور",
+      "personnel_code": "32091353",
+      "phone": "09376122151",
+      "latitude": 37.709574,
+      "longitude": 57.02252,
+      "classes": 1,
+      "girls": 0,
+      "boys": 1,
+      "students": 1,
+      "space_type": "کانکس"
     },
     {
-      "row": 6,
-      "school_code": 53748909,
+      "supervisor": "جلال عدالت",
+      "school_code": "53748909",
       "school_name": "عشایر حلوا چشمه",
-      "manager_name": "ولی امامی (شیفت)",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "37.837772, 56.961333",
-      "location": {
-        "latitude": 37.837772,
-        "longitude": 56.961333
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "96135764",
-      "manager_phone": "09158893451"
+      "teacher_name": "ولی امامی (شیفت)",
+      "personnel_code": "96135764",
+      "phone": "09158893451",
+      "latitude": 37.837772,
+      "longitude": 56.961333,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 7,
-      "school_code": 95142851,
+      "supervisor": "جلال عدالت",
+      "school_code": "95142851",
       "school_name": "شهید صداقت",
-      "manager_name": "اشرف خسروانی درپرچین",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.651654, 56.982227",
-      "location": {
-        "latitude": 37.651654,
-        "longitude": 56.982227
-      },
-      "facility_type": "ساختمان",
-      "manager_personnel_code": "32093318",
-      "manager_phone": "09151887570"
+      "teacher_name": "اشرف خسروانی درپرچین",
+      "personnel_code": "32093318",
+      "phone": "09151887570",
+      "latitude": 37.651654,
+      "longitude": 56.982227,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "ساختمان"
     },
     {
-      "row": 8,
-      "school_code": 96044649,
+      "supervisor": "جلال عدالت",
+      "school_code": "96044649",
       "school_name": "عشایررباط تیره 1",
-      "manager_name": "حسین حسن زاده",
-      "educational_guide": "جلال عدالت",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "38.139226, 56.365067",
-      "location": {
-        "latitude": 38.139226,
-        "longitude": 56.365067
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030424",
-      "manager_phone": "09921551602"
+      "teacher_name": "حسین حسن زاده",
+      "personnel_code": "21030424",
+      "phone": "09921551602",
+      "latitude": 38.139226,
+      "longitude": 56.365067,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 9,
-      "school_code": 53732700,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732700",
       "school_name": "خیراباد تیره  3",
-      "manager_name": "امیر محمد لطیفی",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 10,
-        "total": 17
-      },
-      "GIS": "38.016852, 55.991394",
-      "location": {
-        "latitude": 38.016852,
-        "longitude": 55.991394
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000957",
-      "manager_phone": "09154936887"
+      "teacher_name": "امیر محمد لطیفی",
+      "personnel_code": "21000957",
+      "phone": "09154936887",
+      "latitude": 38.016852,
+      "longitude": 55.991394,
+      "classes": 1,
+      "girls": 7,
+      "boys": 10,
+      "students": 17,
+      "space_type": "کانکس"
     },
     {
-      "row": 10,
-      "school_code": 53732605,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732605",
       "school_name": "نامانلوتیره 2",
-      "manager_name": "امين عيدمحمدزاده عبداباد",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "38.031855, 56.029588",
-      "location": {
-        "latitude": 38.031855,
-        "longitude": 56.029588
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000683",
-      "manager_phone": "09332846364"
+      "teacher_name": "امين عيدمحمدزاده عبداباد",
+      "personnel_code": "21000683",
+      "phone": "09332846364",
+      "latitude": 38.031855,
+      "longitude": 56.029588,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 11,
-      "school_code": 53749001,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53749001",
       "school_name": "عشایربلغان",
-      "manager_name": "مهدی رشیدی توپکانلو",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 4,
-        "total": 8
-      },
-      "GIS": "38.012566, 55.868555",
-      "location": {
-        "latitude": 38.012566,
-        "longitude": 55.868555
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040057",
-      "manager_phone": "09050133276"
+      "teacher_name": "مهدی رشیدی توپکانلو",
+      "personnel_code": "21040057",
+      "phone": "09050133276",
+      "latitude": 38.012566,
+      "longitude": 55.868555,
+      "classes": 1,
+      "girls": 4,
+      "boys": 4,
+      "students": 8,
+      "space_type": "کانکس"
     },
     {
-      "row": 12,
-      "school_code": 53733300,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53733300",
       "school_name": "هشت مرخ مراوه",
-      "manager_name": "امین مقدس کورکانلو",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 2,
-        "total": 6
-      },
-      "GIS": "38.007410, 55.859335",
-      "location": {
-        "latitude": 38.00741,
-        "longitude": 55.859335
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040360",
-      "manager_phone": "09157189683"
+      "teacher_name": "امین مقدس کورکانلو",
+      "personnel_code": "21040360",
+      "phone": "09157189683",
+      "latitude": 38.00741,
+      "longitude": 55.859335,
+      "classes": 1,
+      "girls": 4,
+      "boys": 2,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 13,
-      "school_code": 53759401,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53759401",
       "school_name": "شهیدرمضانی",
-      "manager_name": "محمد رضا پناهی",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 0,
-        "total": 4
-      },
-      "GIS": "38.025516, 55.817021",
-      "location": {
-        "latitude": 38.025516,
-        "longitude": 55.817021
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21020924",
-      "manager_phone": "09307677890"
+      "teacher_name": "محمد رضا پناهی",
+      "personnel_code": "21020924",
+      "phone": "09307677890",
+      "latitude": 38.025516,
+      "longitude": 55.817021,
+      "classes": 1,
+      "girls": 4,
+      "boys": 0,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 14,
-      "school_code": 53739703,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53739703",
       "school_name": "اسلام آبادتیره ا",
-      "manager_name": "جلیل نشان",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "38.011258,  55.915822",
-      "location": {
-        "latitude": 38.011258,
-        "longitude": 55.915822
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040768",
-      "manager_phone": "09358895982"
+      "teacher_name": "جلیل نشان",
+      "personnel_code": "21040768",
+      "phone": "09358895982",
+      "latitude": 38.011258,
+      "longitude": 55.915822,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 15,
-      "school_code": 53752301,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53752301",
       "school_name": "آموزشگاه عشایری بیک گوگلان",
-      "manager_name": "علی محمد نادری",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "38.059066, 55.929877",
-      "location": {
-        "latitude": 38.059066,
-        "longitude": 55.929877
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000914",
-      "manager_phone": "09157196210"
+      "teacher_name": "علی محمد نادری",
+      "personnel_code": "21000914",
+      "phone": "09157196210",
+      "latitude": 38.059066,
+      "longitude": 55.929877,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 16,
-      "school_code": 53732108,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732108",
       "school_name": "ترانلوتیره 1",
-      "manager_name": "جلیل نشان (شیفت)",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 4,
-        "total": 8
-      },
-      "GIS": "38.022893, 55.936393",
-      "location": {
-        "latitude": 38.022893,
-        "longitude": 55.936393
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040768",
-      "manager_phone": "09358895982"
+      "teacher_name": "جلیل نشان (شیفت)",
+      "personnel_code": "21040768",
+      "phone": "09358895982",
+      "latitude": 38.022893,
+      "longitude": 55.936393,
+      "classes": 1,
+      "girls": 4,
+      "boys": 4,
+      "students": 8,
+      "space_type": "کانکس"
     },
     {
-      "row": 17,
-      "school_code": 53732203,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732203",
       "school_name": "ترانلو تیره 2",
-      "manager_name": "محمد کاظم زاده مایوان",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "38.030470, 55.838165",
-      "location": {
-        "latitude": 38.03047,
-        "longitude": 55.838165
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040059",
-      "manager_phone": "09373931490"
+      "teacher_name": "محمد کاظم زاده مایوان",
+      "personnel_code": "21040059",
+      "phone": "09373931490",
+      "latitude": 38.03047,
+      "longitude": 55.838165,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 18,
-      "school_code": 53732309,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732309",
       "school_name": "سیبکانلوتیره 1",
-      "manager_name": "جواد قوی هیکل بوانلو",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 3,
-        "total": 6
-      },
-      "GIS": "38.023365, 55.919604",
-      "location": {
-        "latitude": 38.023365,
-        "longitude": 55.919604
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21020924",
-      "manager_phone": "09919792097"
+      "teacher_name": "جواد قوی هیکل بوانلو",
+      "personnel_code": "21040412",
+      "phone": "09919792097",
+      "latitude": 38.023365,
+      "longitude": 55.919604,
+      "classes": 1,
+      "girls": 3,
+      "boys": 3,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 19,
-      "school_code": 53732404,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732404",
       "school_name": "سیبکانلوتیره 2",
-      "manager_name": "عارف قوی اندام",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 5,
-        "total": 8
-      },
-      "GIS": "38.025374, 55.965377",
-      "location": {
-        "latitude": 38.025374,
-        "longitude": 55.965377
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040055",
-      "manager_phone": "09154916288"
+      "teacher_name": "عارف قوی اندام",
+      "personnel_code": "21040055",
+      "phone": "09154916288",
+      "latitude": 38.025374,
+      "longitude": 55.965377,
+      "classes": 1,
+      "girls": 3,
+      "boys": 5,
+      "students": 8,
+      "space_type": "کانکس"
     },
     {
-      "row": 20,
-      "school_code": 53731709,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53731709",
       "school_name": "میلانلو عشایر",
-      "manager_name": "محمد مهدی بک زاده باغان",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 1,
-        "total": 2
-      },
-      "GIS": "38.024306, 55.984032",
-      "location": {
-        "latitude": 38.024306,
-        "longitude": 55.984032
-      },
-      "facility_type": "ساختمان گلی سنگی",
-      "manager_personnel_code": "21001031",
-      "manager_phone": "09936138851"
+      "teacher_name": "محمد مهدی بک زاده باغان",
+      "personnel_code": "21001031",
+      "phone": "09936138851",
+      "latitude": 38.024306,
+      "longitude": 55.984032,
+      "classes": 1,
+      "girls": 1,
+      "boys": 1,
+      "students": 2,
+      "space_type": "ساختمان گلی سنگی"
     },
     {
-      "row": 21,
-      "school_code": 53732002,
+      "supervisor": "حسین ریحانی",
+      "school_code": "53732002",
       "school_name": "ترانلوتیره 3",
-      "manager_name": "کیوان نادری",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 1,
-        "total": 3
-      },
-      "GIS": "38.069829, 55.903989",
-      "location": {
-        "latitude": 38.069829,
-        "longitude": 55.903989
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "32091378",
-      "manager_phone": "09151887841"
+      "teacher_name": "کیوان نادری",
+      "personnel_code": "32091378",
+      "phone": "09151887841",
+      "latitude": 38.069829,
+      "longitude": 55.903989,
+      "classes": 1,
+      "girls": 2,
+      "boys": 1,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 22,
-      "school_code": 57675507,
+      "supervisor": "حسین ریحانی",
+      "school_code": "57675507",
       "school_name": "تپه خانلق",
-      "manager_name": "مهدی آقاخانی",
-      "educational_guide": "حسین ریحانی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 1,
-        "total": 3
-      },
-      "GIS": "38.006801, 55.983968",
-      "location": {
-        "latitude": 38.006801,
-        "longitude": 55.983968
-      },
-      "facility_type": "خانه عشایر",
-      "manager_personnel_code": "21020883",
-      "manager_phone": "09960990611"
+      "teacher_name": "مهدی آقاخانی",
+      "personnel_code": "21020883",
+      "phone": "09960990611",
+      "latitude": 38.006801,
+      "longitude": 55.983968,
+      "classes": 1,
+      "girls": 2,
+      "boys": 1,
+      "students": 3,
+      "space_type": "خانه عشایر"
     },
     {
-      "row": 23,
-      "school_code": 40978840,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "40978840",
       "school_name": "شهید پارسا سوزنی",
-      "manager_name": "علی کریمیان باغ محله(شیفت)",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 1,
-        "total": 3
-      },
-      "GIS": "37.753806, 55.381895",
-      "location": {
-        "latitude": 37.753806,
-        "longitude": 55.381895
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21980763",
-      "manager_phone": "09105121098"
+      "teacher_name": "علی کریمیان باغ محله(شیفت)",
+      "personnel_code": "21980763",
+      "phone": "09105121098",
+      "latitude": 37.753806,
+      "longitude": 55.381895,
+      "classes": 1,
+      "girls": 2,
+      "boys": 1,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 24,
-      "school_code": 53731201,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53731201",
       "school_name": "قولیانلوتیره 1",
-      "manager_name": "امیر علی محمدی زارع(شیفت)",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 1,
-        "total": 1
-      },
-      "GIS": "37.749477, 55.384874",
-      "location": {
-        "latitude": 37.749477,
-        "longitude": 55.384874
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040358",
-      "manager_phone": "09333497319"
+      "teacher_name": "امیر علی محمدی زارع(شیفت)",
+      "personnel_code": "21040358",
+      "phone": "09333497319",
+      "latitude": 37.749477,
+      "longitude": 55.384874,
+      "classes": 1,
+      "girls": 0,
+      "boys": 1,
+      "students": 1,
+      "space_type": "کانکس"
     },
     {
-      "row": 25,
-      "school_code": 53733205,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53733205",
       "school_name": "رباط _عشایر",
-      "manager_name": "مرتضی کاظم پور",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.747346, 55.360552",
-      "location": {
-        "latitude": 37.747346,
-        "longitude": 55.360552
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21041331",
-      "manager_phone": "09153889200"
+      "teacher_name": "مرتضی کاظم پور",
+      "personnel_code": "21041331",
+      "phone": "09153889200",
+      "latitude": 37.747346,
+      "longitude": 55.360552,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 26,
-      "school_code": 53747304,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53747304",
       "school_name": "عشایری قلعه حسن",
-      "manager_name": "امیر علی محمدی زارع(شیفت اصلی)",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 1,
-        "total": 2
-      },
-      "GIS": "37.683979, 55.308369",
-      "location": {
-        "latitude": 37.683979,
-        "longitude": 55.308369
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040358",
-      "manager_phone": "09333497319"
+      "teacher_name": "امیر علی محمدی زارع(شیفت اصلی)",
+      "personnel_code": "21040358",
+      "phone": "09333497319",
+      "latitude": 37.683979,
+      "longitude": 55.308369,
+      "classes": 1,
+      "girls": 1,
+      "boys": 1,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 27,
-      "school_code": 53747801,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53747801",
       "school_name": "عشایری نقدو",
-      "manager_name": "حسن خوش خبرامیرانلو(شیفت)",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 8,
-        "total": 9
-      },
-      "GIS": "37.667059,  55.418561",
-      "location": {
-        "latitude": 37.667059,
-        "longitude": 55.418561
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21990055",
-      "manager_phone": "09911572559"
+      "teacher_name": "حسن خوش خبرامیرانلو(شیفت)",
+      "personnel_code": "21990055",
+      "phone": "09911572559",
+      "latitude": 37.667059,
+      "longitude": 55.418561,
+      "classes": 1,
+      "girls": 1,
+      "boys": 8,
+      "students": 9,
+      "space_type": "کانکس"
     },
     {
-      "row": 28,
-      "school_code": 53748105,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53748105",
       "school_name": "عشایرنظرمحمدتیره 1",
-      "manager_name": "علی حیدر پور سکه",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 9,
-        "boys": 5,
-        "total": 14
-      },
-      "GIS": "37.653501, 55.461334",
-      "location": {
-        "latitude": 37.653501,
-        "longitude": 55.461334
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21020456",
-      "manager_phone": "09157424629"
+      "teacher_name": "علی حیدر پور سکه",
+      "personnel_code": "21020456",
+      "phone": "09157424629",
+      "latitude": 37.653501,
+      "longitude": 55.461334,
+      "classes": 1,
+      "girls": 9,
+      "boys": 5,
+      "students": 14,
+      "space_type": "کانکس"
     },
     {
-      "row": 29,
-      "school_code": 53748708,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53748708",
       "school_name": "عشایری شهید ستاررمضانی",
-      "manager_name": "حسن خوش خبرامیرانلو",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 3,
-        "total": 6
-      },
-      "GIS": "37.656411, 55.492487",
-      "location": {
-        "latitude": 37.656411,
-        "longitude": 55.492487
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21990055",
-      "manager_phone": "09911572559"
+      "teacher_name": "حسن خوش خبرامیرانلو",
+      "personnel_code": "21990055",
+      "phone": "09911572559",
+      "latitude": 37.656411,
+      "longitude": 55.492487,
+      "classes": 1,
+      "girls": 3,
+      "boys": 3,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 30,
-      "school_code": 53759103,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53759103",
       "school_name": "نظرمحمدتیره 2",
-      "manager_name": "سیدسعید حسین زاده",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 4,
-        "total": 7
-      },
-      "GIS": "37.609094, 55.378298",
-      "location": {
-        "latitude": 37.609094,
-        "longitude": 55.378298
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030328",
-      "manager_phone": "09154562978"
+      "teacher_name": "سیدسعید حسین زاده",
+      "personnel_code": "21030328",
+      "phone": "09154562978",
+      "latitude": 37.609094,
+      "longitude": 55.378298,
+      "classes": 1,
+      "girls": 3,
+      "boys": 4,
+      "students": 7,
+      "space_type": "کانکس"
     },
     {
-      "row": 31,
-      "school_code": 53759304,
+      "supervisor": "سید حسن باقرزاده",
+      "school_code": "53759304",
       "school_name": "نقدوتیره 2",
-      "manager_name": "سینا سیف اله زاده",
-      "educational_guide": "سید حسن باقرزاده",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 1,
-        "total": 3
-      },
-      "GIS": "37.673580, 55.333122",
-      "location": {
-        "latitude": 37.67358,
-        "longitude": 55.333122
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21040056",
-      "manager_phone": "09157194058"
+      "teacher_name": "سینا سیف اله زاده",
+      "personnel_code": "21040056",
+      "phone": "09157194058",
+      "latitude": 37.67358,
+      "longitude": 55.333122,
+      "classes": 1,
+      "girls": 2,
+      "boys": 1,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 32,
-      "school_code": 53715608,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53715608",
       "school_name": "باچوانلو_تیره 2",
-      "manager_name": "وحید گوهرنیا",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 3,
-        "total": 10
-      },
-      "GIS": "37.848437, 55.995531",
-      "location": {
-        "latitude": 37.848437,
-        "longitude": 55.995531
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21990062",
-      "manager_phone": "09915157001"
+      "teacher_name": "وحید گوهرنیا",
+      "personnel_code": "21990062",
+      "phone": "09915157001",
+      "latitude": 37.848437,
+      "longitude": 55.995531,
+      "classes": 1,
+      "girls": 7,
+      "boys": 3,
+      "students": 10,
+      "space_type": "کانکس"
     },
     {
-      "row": 33,
-      "school_code": 53726701,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53726701",
       "school_name": "باچوانلوتیره 1",
-      "manager_name": "میلاد علینژاد",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 7,
-        "total": 14
-      },
-      "GIS": "37.836678, 56.046504",
-      "location": {
-        "latitude": 37.836678,
-        "longitude": 56.046504
-      },
-      "facility_type": "ساختمان",
-      "manager_personnel_code": "21030469",
-      "manager_phone": "09930602190"
+      "teacher_name": "میلاد علینژاد",
+      "personnel_code": "21030469",
+      "phone": "09930602190",
+      "latitude": 37.836678,
+      "longitude": 56.046504,
+      "classes": 1,
+      "girls": 7,
+      "boys": 7,
+      "students": 14,
+      "space_type": "ساختمان"
     },
     {
-      "row": 34,
-      "school_code": 53731000,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53731000",
       "school_name": "عمارلو عشایر",
-      "manager_name": "مصطفی رسولی",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 5,
-        "total": 5
-      },
-      "GIS": "37.865297,55.884303",
-      "location": {
-        "latitude": 37.865297,
-        "longitude": 55.884303
-      },
-      "facility_type": "ساختمان",
-      "manager_personnel_code": "21030353",
-      "manager_phone": "09157423137"
+      "teacher_name": "مصطفی رسولی",
+      "personnel_code": "21030353",
+      "phone": "09157423137",
+      "latitude": 37.865297,
+      "longitude": 55.884303,
+      "classes": 1,
+      "girls": 0,
+      "boys": 5,
+      "students": 5,
+      "space_type": "ساختمان"
     },
     {
-      "row": 35,
-      "school_code": 53731307,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53731307",
       "school_name": "قهرمانلوتیره 1",
-      "manager_name": "یاسین بختیاری",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 8,
-        "total": 15
-      },
-      "GIS": "37.808743, 55.724112",
-      "location": {
-        "latitude": 37.808743,
-        "longitude": 55.724112
-      },
-      "facility_type": "ساختمان",
-      "manager_personnel_code": "21000951",
-      "manager_phone": "09013972477"
+      "teacher_name": "یاسین بختیاری",
+      "personnel_code": "21000951",
+      "phone": "09013972477",
+      "latitude": 37.808743,
+      "longitude": 55.724112,
+      "classes": 1,
+      "girls": 7,
+      "boys": 8,
+      "students": 15,
+      "space_type": "ساختمان"
     },
     {
-      "row": 36,
-      "school_code": 53731804,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53731804",
       "school_name": "روتانلوعشایر",
-      "manager_name": "پوریا جعفری",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 7,
-        "total": 7
-      },
-      "GIS": "37.946627, 55.663372",
-      "location": {
-        "latitude": 37.946627,
-        "longitude": 55.663372
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001033",
-      "manager_phone": "09156412823"
+      "teacher_name": "پوریا جعفری",
+      "personnel_code": "21001033",
+      "phone": "09156412823",
+      "latitude": 37.946627,
+      "longitude": 55.663372,
+      "classes": 1,
+      "girls": 0,
+      "boys": 7,
+      "students": 7,
+      "space_type": "کانکس"
     },
     {
-      "row": 37,
-      "school_code": 53746905,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53746905",
       "school_name": "عشایری شهیدعظیمیان",
-      "manager_name": "میلاد زمانی",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 0,
-        "total": 2
-      },
-      "GIS": "37.816645, 55.793543",
-      "location": {
-        "latitude": 37.816645,
-        "longitude": 55.793543
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030319",
-      "manager_phone": "09039192508"
+      "teacher_name": "میلاد زمانی",
+      "personnel_code": "21030319",
+      "phone": "09039192508",
+      "latitude": 37.816645,
+      "longitude": 55.793543,
+      "classes": 1,
+      "girls": 2,
+      "boys": 0,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 38,
-      "school_code": 53748602,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53748602",
       "school_name": "عشایری روتانلوتیره 2",
-      "manager_name": "سید حسین جعفرزاده",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 6,
-        "boys": 4,
-        "total": 10
-      },
-      "GIS": "37.944379, 55.688060",
-      "location": {
-        "latitude": 37.944379,
-        "longitude": 55.68806
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030298",
-      "manager_phone": "09361895815"
+      "teacher_name": "سید حسین جعفرزاده",
+      "personnel_code": "21030298",
+      "phone": "09361895815",
+      "latitude": 37.944379,
+      "longitude": 55.68806,
+      "classes": 1,
+      "girls": 6,
+      "boys": 4,
+      "students": 10,
+      "space_type": "کانکس"
     },
     {
-      "row": 39,
-      "school_code": 53759209,
+      "supervisor": "سید محسن علوی",
+      "school_code": "53759209",
       "school_name": "ملوانلوتیره 5",
-      "manager_name": "محمد فضلی قهرمانلو",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 4,
-        "total": 7
-      },
-      "GIS": "37.812623, 55.652238",
-      "location": {
-        "latitude": 37.812623,
-        "longitude": 55.652238
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "32091586",
-      "manager_phone": "09151890903"
+      "teacher_name": "محمد فضلی قهرمانلو",
+      "personnel_code": "32091586",
+      "phone": "09151890903",
+      "latitude": 37.812623,
+      "longitude": 55.652238,
+      "classes": 1,
+      "girls": 3,
+      "boys": 4,
+      "students": 7,
+      "space_type": "کانکس"
     },
     {
-      "row": 40,
-      "school_code": 95142855,
+      "supervisor": "سید محسن علوی",
+      "school_code": "95142855",
       "school_name": "شهید ایمانی",
-      "manager_name": "سجاد سعادت (شیفت دارد)",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 2,
-      "students": {
-        "girls": 4,
-        "boys": 10,
-        "total": 14
-      },
-      "GIS": "37.841222, 56.038597",
-      "location": {
-        "latitude": 37.841222,
-        "longitude": 56.038597
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030368",
-      "manager_phone": "09007071110"
+      "teacher_name": "سجاد سعادت (شیفت دارد)",
+      "personnel_code": "21030368",
+      "phone": "09007071110",
+      "latitude": 37.841222,
+      "longitude": 56.038597,
+      "classes": 2,
+      "girls": 4,
+      "boys": 10,
+      "students": 14,
+      "space_type": "کانکس"
     },
     {
-      "row": 41,
-      "school_code": 95142856,
+      "supervisor": "سید محسن علوی",
+      "school_code": "95142856",
       "school_name": "شهید رجعتی",
-      "manager_name": "اميرحسين صبور",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 3,
-        "total": 4
-      },
-      "GIS": "37.852758, 55.948386",
-      "location": {
-        "latitude": 37.852758,
-        "longitude": 55.948386
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000378",
-      "manager_phone": "09904172097"
+      "teacher_name": "اميرحسين صبور",
+      "personnel_code": "21000378",
+      "phone": "09904172097",
+      "latitude": 37.852758,
+      "longitude": 55.948386,
+      "classes": 1,
+      "girls": 1,
+      "boys": 3,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 42,
-      "school_code": 96044648,
+      "supervisor": "سید محسن علوی",
+      "school_code": "96044648",
       "school_name": "عشایر تپه جیک",
-      "manager_name": "سیدسعید محسنی",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 3,
-        "total": 10
-      },
-      "GIS": "37.823934, 55.698740",
-      "location": {
-        "latitude": 37.823934,
-        "longitude": 55.69874
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "34990190",
-      "manager_phone": "09155983634"
+      "teacher_name": "سیدسعید محسنی",
+      "personnel_code": "34990190",
+      "phone": "09155983634",
+      "latitude": 37.823934,
+      "longitude": 55.69874,
+      "classes": 1,
+      "girls": 7,
+      "boys": 3,
+      "students": 10,
+      "space_type": "کانکس"
     },
     {
-      "row": 43,
-      "school_code": 96069727,
+      "supervisor": "سید محسن علوی",
+      "school_code": "96069727",
       "school_name": "عشایر پرسیمان",
-      "manager_name": "حیدرعلی شهیدیان (شیفت)",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 2,
-      "students": {
-        "girls": 2,
-        "boys": 3,
-        "total": 5
-      },
-      "GIS": "37.801387, 55.743174",
-      "location": {
-        "latitude": 37.801387,
-        "longitude": 55.743174
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "32065128",
-      "manager_phone": "09035157463"
+      "teacher_name": "حیدرعلی شهیدیان (شیفت)",
+      "personnel_code": "32065128",
+      "phone": "09035157463",
+      "latitude": 37.801387,
+      "longitude": 55.743174,
+      "classes": 2,
+      "girls": 2,
+      "boys": 3,
+      "students": 5,
+      "space_type": "کانکس"
     },
     {
-      "row": 44,
-      "school_code": 96118526,
+      "supervisor": "سید محسن علوی",
+      "school_code": "96118526",
       "school_name": "هشت مرخ مانه سفیدار",
-      "manager_name": "محمد رضا مایل",
-      "educational_guide": "سید محسن علوی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 8,
-        "total": 15
-      },
-      "GIS": "37.808743, 55.724112",
-      "location": {
-        "latitude": 37.808743,
-        "longitude": 55.724112
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000958",
-      "manager_phone": "09211828854"
+      "teacher_name": "محمد رضا مایل",
+      "personnel_code": "21000958",
+      "phone": "09211828854",
+      "latitude": 37.808743,
+      "longitude": 55.724112,
+      "classes": 1,
+      "girls": 7,
+      "boys": 8,
+      "students": 15,
+      "space_type": "کانکس"
     },
     {
-      "row": 45,
-      "school_code": 53731106,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53731106",
       "school_name": "قولیانلو تیره 2",
-      "manager_name": "امیر حسین حیدرزاده حصار",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 2,
-        "total": 4
-      },
-      "GIS": "37.937351, 55.744833",
-      "location": {
-        "latitude": 37.937351,
-        "longitude": 55.744833
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001035",
-      "manager_phone": "09035913617"
+      "teacher_name": "امیر حسین حیدرزاده حصار",
+      "personnel_code": "21001035",
+      "phone": "09035913617",
+      "latitude": 37.937351,
+      "longitude": 55.744833,
+      "classes": 1,
+      "girls": 2,
+      "boys": 2,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 46,
-      "school_code": 53731901,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53731901",
       "school_name": "هفت چاه عشایر",
-      "manager_name": "داود جهاندیده",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 2,
-        "total": 4
-      },
-      "GIS": "37.923594, 55.788675",
-      "location": {
-        "latitude": 37.923594,
-        "longitude": 55.788675
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030299",
-      "manager_phone": "09359598341"
+      "teacher_name": "داود جهاندیده",
+      "personnel_code": "21030299",
+      "phone": "09359598341",
+      "latitude": 37.923594,
+      "longitude": 55.788675,
+      "classes": 1,
+      "girls": 2,
+      "boys": 2,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 47,
-      "school_code": 53746801,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53746801",
       "school_name": "عشایری قپز",
-      "manager_name": "امیر حسین حیدرزاده حصار (شیفت)",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 0,
-        "total": 2
-      },
-      "GIS": "37.918017, 55.765599",
-      "location": {
-        "latitude": 37.918017,
-        "longitude": 55.765599
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001035",
-      "manager_phone": "09035913617"
+      "teacher_name": "امیر حسین حیدرزاده حصار (شیفت)",
+      "personnel_code": "21001035",
+      "phone": "09035913617",
+      "latitude": 37.918017,
+      "longitude": 55.765599,
+      "classes": 1,
+      "girls": 2,
+      "boys": 0,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 48,
-      "school_code": 53747505,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53747505",
       "school_name": "عشایری دشت تقر 1",
-      "manager_name": "مهدی خودآرام",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.990001, 55.668340",
-      "location": {
-        "latitude": 37.990001,
-        "longitude": 55.66834
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "94060934",
-      "manager_phone": "09933234302"
+      "teacher_name": "مهدی خودآرام",
+      "personnel_code": "94060934",
+      "phone": "09933234302",
+      "latitude": 37.990001,
+      "longitude": 55.66834,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 49,
-      "school_code": 53747600,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53747600",
       "school_name": "عشایری دشت تقر2",
-      "manager_name": "احمد فرهادی",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 3,
-        "total": 3
-      },
-      "GIS": "37.968327, 55.605045",
-      "location": {
-        "latitude": 37.968327,
-        "longitude": 55.605045
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "94060958",
-      "manager_phone": "09013571096"
+      "teacher_name": "احمد فرهادی",
+      "personnel_code": "94060958",
+      "phone": "09013571096",
+      "latitude": 37.968327,
+      "longitude": 55.605045,
+      "classes": 1,
+      "girls": 0,
+      "boys": 3,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 50,
-      "school_code": 53748200,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53748200",
       "school_name": "عشایری سرخ قلعه",
-      "manager_name": "علی شکفته",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 0,
-        "total": 2
-      },
-      "GIS": "37.916396, 55.818806",
-      "location": {
-        "latitude": 37.916396,
-        "longitude": 55.818806
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "34990271",
-      "manager_phone": "09384337676"
+      "teacher_name": "علی شکفته",
+      "personnel_code": "34990271",
+      "phone": "09384337676",
+      "latitude": 37.916396,
+      "longitude": 55.818806,
+      "classes": 1,
+      "girls": 2,
+      "boys": 0,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 51,
-      "school_code": 53748306,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53748306",
       "school_name": "عشایری باچوانلوتیره 4",
-      "manager_name": "علی تقویان",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 2,
-        "total": 4
-      },
-      "GIS": "38.081876, 55.638347",
-      "location": {
-        "latitude": 38.081876,
-        "longitude": 55.638347
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "34990171",
-      "manager_phone": "09388361702"
+      "teacher_name": "علی تقویان",
+      "personnel_code": "34990171",
+      "phone": "09388361702",
+      "latitude": 38.081876,
+      "longitude": 55.638347,
+      "classes": 1,
+      "girls": 2,
+      "boys": 2,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 52,
-      "school_code": 53748401,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53748401",
       "school_name": "عشایری قره چاردک 1",
-      "manager_name": "موسی سعادتیار چوکانلو",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 1,
-        "total": 5
-      },
-      "GIS": "37.923915, 55.792954",
-      "location": {
-        "latitude": 37.923915,
-        "longitude": 55.792954
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "94060986",
-      "manager_phone": "09930272171"
+      "teacher_name": "موسی سعادتیار چوکانلو",
+      "personnel_code": "94060986",
+      "phone": "09930272171",
+      "latitude": 37.923915,
+      "longitude": 55.792954,
+      "classes": 1,
+      "girls": 4,
+      "boys": 1,
+      "students": 5,
+      "space_type": "کانکس"
     },
     {
-      "row": 53,
-      "school_code": 53748803,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53748803",
       "school_name": "عشایری قره چاردک 2",
-      "manager_name": "سید محمد مهدی ولی زاده سکه",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 6,
-        "boys": 6,
-        "total": 12
-      },
-      "GIS": "37.965188, 55.725315",
-      "location": {
-        "latitude": 37.965188,
-        "longitude": 55.725315
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000457",
-      "manager_phone": "09014932534"
+      "teacher_name": "سید محمد مهدی ولی زاده سکه",
+      "personnel_code": "21000457",
+      "phone": "09014932534",
+      "latitude": 37.965188,
+      "longitude": 55.725315,
+      "classes": 1,
+      "girls": 6,
+      "boys": 6,
+      "students": 12,
+      "space_type": "کانکس"
     },
     {
-      "row": 54,
-      "school_code": 53759008,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "53759008",
       "school_name": "عشایری هفت چاه تیره 2",
-      "manager_name": "بهنام حیدری",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 2,
-        "total": 6
-      },
-      "GIS": "37.944150, 55.805159",
-      "location": {
-        "latitude": 37.94415,
-        "longitude": 55.805159
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21031494",
-      "manager_phone": "09921904221"
+      "teacher_name": "بهنام حیدری",
+      "personnel_code": "21031494",
+      "phone": "09921904221",
+      "latitude": 37.94415,
+      "longitude": 55.805159,
+      "classes": 1,
+      "girls": 4,
+      "boys": 2,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 55,
-      "school_code": 95041762,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "95041762",
       "school_name": "شهدای عشایر",
-      "manager_name": "جعفر حبیبی قولانلو",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 5,
-        "boys": 10,
-        "total": 15
-      },
-      "GIS": "37.952534, 55.637634",
-      "location": {
-        "latitude": 37.952534,
-        "longitude": 55.637634
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001034",
-      "manager_phone": "09934054998"
+      "teacher_name": "جعفر حبیبی قولانلو",
+      "personnel_code": "21001034",
+      "phone": "09934054998",
+      "latitude": 37.952534,
+      "longitude": 55.637634,
+      "classes": 1,
+      "girls": 5,
+      "boys": 10,
+      "students": 15,
+      "space_type": "کانکس"
     },
     {
-      "row": 56,
-      "school_code": 95142854,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "95142854",
       "school_name": "شهید عمادی",
-      "manager_name": "مهدی مومنی نسب",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 5,
-        "total": 6
-      },
-      "GIS": "38.081833, 55.638159",
-      "location": {
-        "latitude": 38.081833,
-        "longitude": 55.638159
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "34990169",
-      "manager_phone": "09051901431"
+      "teacher_name": "مهدی مومنی نسب",
+      "personnel_code": "34990169",
+      "phone": "09051901431",
+      "latitude": 38.081833,
+      "longitude": 55.638159,
+      "classes": 1,
+      "girls": 1,
+      "boys": 5,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 57,
-      "school_code": 96118662,
+      "supervisor": "محسن اسمعیلی",
+      "school_code": "96118662",
       "school_name": "قره چاردک 3",
-      "manager_name": "احسان مینا",
-      "educational_guide": "محسن اسمعیلی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 2,
-        "total": 4
-      },
-      "GIS": "37.963933, 55.728187",
-      "location": {
-        "latitude": 37.963933,
-        "longitude": 55.728187
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21020867",
-      "manager_phone": "09921881619"
+      "teacher_name": "احسان مینا",
+      "personnel_code": "21020867",
+      "phone": "09921881619",
+      "latitude": 37.963933,
+      "longitude": 55.728187,
+      "classes": 1,
+      "girls": 2,
+      "boys": 2,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 58,
-      "school_code": 53731402,
+      "supervisor": "هادی الهی",
+      "school_code": "53731402",
       "school_name": "خیرابادتیره 1",
-      "manager_name": "متین طاهری",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 4,
-        "total": 5
-      },
-      "GIS": "37.804505, 55.520207",
-      "location": {
-        "latitude": 37.804505,
-        "longitude": 55.520207
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001038",
-      "manager_phone": "09301507882"
+      "teacher_name": "متین طاهری",
+      "personnel_code": "21001038",
+      "phone": "09301507882",
+      "latitude": 37.804505,
+      "longitude": 55.520207,
+      "classes": 1,
+      "girls": 1,
+      "boys": 4,
+      "students": 5,
+      "space_type": "کانکس"
     },
     {
-      "row": 59,
-      "school_code": 53731508,
+      "supervisor": "هادی الهی",
+      "school_code": "53731508",
       "school_name": "خیراباد تیره 2",
-      "manager_name": "مهدی تنها",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.825987, 55.502295",
-      "location": {
-        "latitude": 37.825987,
-        "longitude": 55.502295
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001032",
-      "manager_phone": "09381843293"
+      "teacher_name": "مهدی تنها",
+      "personnel_code": "21001032",
+      "phone": "09381843293",
+      "latitude": 37.825987,
+      "longitude": 55.502295,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 60,
-      "school_code": 53732501,
+      "supervisor": "هادی الهی",
+      "school_code": "53732501",
       "school_name": "نامانلوتیره1",
-      "manager_name": "مصطفی صابریان",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 0,
-        "total": 4
-      },
-      "GIS": "37.859033, 55.509529",
-      "location": {
-        "latitude": 37.859033,
-        "longitude": 55.509529
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001037",
-      "manager_phone": "09928106265"
+      "teacher_name": "مصطفی صابریان",
+      "personnel_code": "21001037",
+      "phone": "09928106265",
+      "latitude": 37.859033,
+      "longitude": 55.509529,
+      "classes": 1,
+      "girls": 4,
+      "boys": 0,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 61,
-      "school_code": 53742400,
+      "supervisor": "هادی الهی",
+      "school_code": "53742400",
       "school_name": "عشایرکلاته زمان",
-      "manager_name": "رضا محمودی",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 8,
-        "boys": 4,
-        "total": 12
-      },
-      "GIS": "37.785965, 55.446797",
-      "location": {
-        "latitude": 37.785965,
-        "longitude": 55.446797
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001040",
-      "manager_phone": "09915499149"
+      "teacher_name": "رضا محمودی",
+      "personnel_code": "21001040",
+      "phone": "09915499149",
+      "latitude": 37.785965,
+      "longitude": 55.446797,
+      "classes": 1,
+      "girls": 8,
+      "boys": 4,
+      "students": 12,
+      "space_type": "کانکس"
     },
     {
-      "row": 62,
-      "school_code": 53747401,
+      "supervisor": "هادی الهی",
+      "school_code": "53747401",
       "school_name": "عشایری سرداب",
-      "manager_name": "عرفان علیزاده شیروان",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 11,
-        "total": 15
-      },
-      "GIS": "37.824963, 55.508831",
-      "location": {
-        "latitude": 37.824963,
-        "longitude": 55.508831
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000956",
-      "manager_phone": "09033865617"
+      "teacher_name": "عرفان علیزاده شیروان",
+      "personnel_code": "21000956",
+      "phone": "09033865617",
+      "latitude": 37.824963,
+      "longitude": 55.508831,
+      "classes": 1,
+      "girls": 4,
+      "boys": 11,
+      "students": 15,
+      "space_type": "کانکس"
     },
     {
-      "row": 63,
-      "school_code": 53747706,
+      "supervisor": "هادی الهی",
+      "school_code": "53747706",
       "school_name": "عشایری میلانلوتیره 2",
-      "manager_name": "امیرحسین اخلاقیان",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 3,
-        "total": 5
-      },
-      "GIS": "37.816602, 55.462916",
-      "location": {
-        "latitude": 37.816602,
-        "longitude": 55.462916
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000950",
-      "manager_phone": "09397446134"
+      "teacher_name": "امیرحسین اخلاقیان",
+      "personnel_code": "21000950",
+      "phone": "09397446134",
+      "latitude": 37.816602,
+      "longitude": 55.462916,
+      "classes": 1,
+      "girls": 2,
+      "boys": 3,
+      "students": 5,
+      "space_type": "کانکس"
     },
     {
-      "row": 64,
-      "school_code": 53748001,
+      "supervisor": "هادی الهی",
+      "school_code": "53748001",
       "school_name": "عشایری کلاته زمان تیره 2",
-      "manager_name": "رضا رحیمیان",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 7,
-        "boys": 5,
-        "total": 12
-      },
-      "GIS": "37.866810,  55.509265",
-      "location": {
-        "latitude": 37.86681,
-        "longitude": 55.509265
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000955",
-      "manager_phone": "09386230635"
+      "teacher_name": "رضا رحیمیان",
+      "personnel_code": "21000955",
+      "phone": "09386230635",
+      "latitude": 37.86681,
+      "longitude": 55.509265,
+      "classes": 1,
+      "girls": 7,
+      "boys": 5,
+      "students": 12,
+      "space_type": "کانکس"
     },
     {
-      "row": 65,
-      "school_code": 53749107,
+      "supervisor": "هادی الهی",
+      "school_code": "53749107",
       "school_name": "عشایربیگ",
-      "manager_name": "محمد حسام خزایی",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 1,
-        "total": 4
-      },
-      "GIS": "37.806393, 55.511482",
-      "location": {
-        "latitude": 37.806393,
-        "longitude": 55.511482
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000954",
-      "manager_phone": "09962940944"
+      "teacher_name": "محمد حسام خزایی",
+      "personnel_code": "21000954",
+      "phone": "09962940944",
+      "latitude": 37.806393,
+      "longitude": 55.511482,
+      "classes": 1,
+      "girls": 3,
+      "boys": 1,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 66,
-      "school_code": 96069728,
+      "supervisor": "هادی الهی",
+      "school_code": "96069728",
       "school_name": "عمارلو عشایر تیره 1",
-      "manager_name": "محمد محمد زاده",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 8,
-        "boys": 2,
-        "total": 10
-      },
-      "GIS": "37.804347, 55.535981",
-      "location": {
-        "latitude": 37.804347,
-        "longitude": 55.535981
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21001039",
-      "manager_phone": "09052117082"
+      "teacher_name": "محمد محمد زاده",
+      "personnel_code": "21001039",
+      "phone": "09052117082",
+      "latitude": 37.804347,
+      "longitude": 55.535981,
+      "classes": 1,
+      "girls": 8,
+      "boys": 2,
+      "students": 10,
+      "space_type": "کانکس"
     },
     {
-      "row": 67,
-      "school_code": 96069946,
+      "supervisor": "هادی الهی",
+      "school_code": "96069946",
       "school_name": "عشایری سرداب تیره 2",
-      "manager_name": "علی کریمیان باغ محله",
-      "educational_guide": "هادی الهی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 3,
-        "total": 3
-      },
-      "GIS": "37.801283, 55.420563",
-      "location": {
-        "latitude": 37.801283,
-        "longitude": 55.420563
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21980763",
-      "manager_phone": "09105121098"
+      "teacher_name": "علی کریمیان باغ محله",
+      "personnel_code": "21980763",
+      "phone": "09105121098",
+      "latitude": 37.801283,
+      "longitude": 55.420563,
+      "classes": 1,
+      "girls": 0,
+      "boys": 3,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 68,
-      "school_code": 40978839,
+      "supervisor": "یونس حسینی",
+      "school_code": "40978839",
       "school_name": "شهید علی رستمی",
-      "manager_name": "یونس محمدابراهیم زاده سپاسگزار",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 4,
-        "total": 4
-      },
-      "GIS": "37.887133, 55.659477",
-      "location": {
-        "latitude": 37.887133,
-        "longitude": 55.659477
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030430",
-      "manager_phone": "09961019848"
+      "teacher_name": "یونس محمدابراهیم زاده سپاسگزار",
+      "personnel_code": "21030430",
+      "phone": "09961019848",
+      "latitude": 37.887133,
+      "longitude": 55.659477,
+      "classes": 1,
+      "girls": 0,
+      "boys": 4,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 69,
-      "school_code": 53731603,
+      "supervisor": "یونس حسینی",
+      "school_code": "53731603",
       "school_name": "قهرمانلو تیره 2",
-      "manager_name": "عباس  صدیق زاده",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 3,
-        "total": 4
-      },
-      "GIS": "37.862464, 55.321179",
-      "location": {
-        "latitude": 37.862464,
-        "longitude": 55.321179
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030344",
-      "manager_phone": "09928566037"
+      "teacher_name": "عباس  صدیق زاده",
+      "personnel_code": "21030344",
+      "phone": "09928566037",
+      "latitude": 37.862464,
+      "longitude": 55.321179,
+      "classes": 1,
+      "girls": 1,
+      "boys": 3,
+      "students": 4,
+      "space_type": "کانکس"
     },
     {
-      "row": 70,
-      "school_code": 53732806,
+      "supervisor": "یونس حسینی",
+      "school_code": "53732806",
       "school_name": "قهرمانلوشامیر",
-      "manager_name": "علی رستگار",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 3,
-        "boys": 3,
-        "total": 6
-      },
-      "GIS": "37.800703, 55.413549",
-      "location": {
-        "latitude": 37.800703,
-        "longitude": 55.413549
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030454",
-      "manager_phone": "09933740221"
+      "teacher_name": "علی رستگار",
+      "personnel_code": "21030454",
+      "phone": "09933740221",
+      "latitude": 37.800703,
+      "longitude": 55.413549,
+      "classes": 1,
+      "girls": 3,
+      "boys": 3,
+      "students": 6,
+      "space_type": "کانکس"
     },
     {
-      "row": 71,
-      "school_code": 53736909,
+      "supervisor": "یونس حسینی",
+      "school_code": "53736909",
       "school_name": "قهرمانلوتیره 3",
-      "manager_name": "رضا رضايي مقدم رشوانلو",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.836381, 55.324929",
-      "location": {
-        "latitude": 37.836381,
-        "longitude": 55.324929
-      },
-      "facility_type": "ساختمان سیمانی نیاز به تعمیر",
-      "manager_personnel_code": "21000304",
-      "manager_phone": "09357806498"
+      "teacher_name": "رضا رضايي مقدم رشوانلو",
+      "personnel_code": "21000304",
+      "phone": "09357806498",
+      "latitude": 37.836381,
+      "longitude": 55.324929,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "ساختمان سیمانی نیاز به تعمیر"
     },
     {
-      "row": 72,
-      "school_code": 53738500,
+      "supervisor": "یونس حسینی",
+      "school_code": "53738500",
       "school_name": "عشایرقهرمانلوتیره 5",
-      "manager_name": "علیرضا اکبری بهمدی",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 4,
-        "boys": 3,
-        "total": 7
-      },
-      "GIS": "37.799207, 55.389510",
-      "location": {
-        "latitude": 37.799207,
-        "longitude": 55.38951
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030415",
-      "manager_phone": "09905059502"
+      "teacher_name": "علیرضا اکبری بهمدی",
+      "personnel_code": "21030415",
+      "phone": "09905059502",
+      "latitude": 37.799207,
+      "longitude": 55.38951,
+      "classes": 1,
+      "girls": 4,
+      "boys": 3,
+      "students": 7,
+      "space_type": "کانکس"
     },
     {
-      "row": 73,
-      "school_code": 53738606,
+      "supervisor": "یونس حسینی",
+      "school_code": "53738606",
       "school_name": "عشایرباچوانلوتیره 3",
-      "manager_name": "احمد صدیق زاده",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 5,
-        "boys": 4,
-        "total": 9
-      },
-      "GIS": "37.893981, 55.296938",
-      "location": {
-        "latitude": 37.893981,
-        "longitude": 55.296938
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "94049096",
-      "manager_phone": "09157164247"
+      "teacher_name": "احمد صدیق زاده",
+      "personnel_code": "94049096",
+      "phone": "09157164247",
+      "latitude": 37.893981,
+      "longitude": 55.296938,
+      "classes": 1,
+      "girls": 5,
+      "boys": 4,
+      "students": 9,
+      "space_type": "کانکس"
     },
     {
-      "row": 74,
-      "school_code": 53738701,
+      "supervisor": "یونس حسینی",
+      "school_code": "53738701",
       "school_name": "عشایرچوبانجق",
-      "manager_name": "رحیم قربانی",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 6,
-        "boys": 5,
-        "total": 11
-      },
-      "GIS": "37.908240, 55.325645",
-      "location": {
-        "latitude": 37.90824,
-        "longitude": 55.325645
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21030345",
-      "manager_phone": "09915847468"
+      "teacher_name": "رحیم قربانی",
+      "personnel_code": "21030345",
+      "phone": "09915847468",
+      "latitude": 37.90824,
+      "longitude": 55.325645,
+      "classes": 1,
+      "girls": 6,
+      "boys": 5,
+      "students": 11,
+      "space_type": "کانکس"
     },
     {
-      "row": 75,
-      "school_code": 53738807,
+      "supervisor": "یونس حسینی",
+      "school_code": "53738807",
       "school_name": "عشایرقهرمانلوتیره 4",
-      "manager_name": "رضا رضایی مقدم (شیفت)",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 2,
-      "students": {
-        "girls": 1,
-        "boys": 4,
-        "total": 5
-      },
-      "GIS": "37.793707, 55.359500",
-      "location": {
-        "latitude": 37.793707,
-        "longitude": 55.3595
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21000304",
-      "manager_phone": "09357806498"
+      "teacher_name": "رضا رضایی مقدم (شیفت)",
+      "personnel_code": "21000304",
+      "phone": "09357806498",
+      "latitude": 37.793707,
+      "longitude": 55.3595,
+      "classes": 2,
+      "girls": 1,
+      "boys": 4,
+      "students": 5,
+      "space_type": "کانکس"
     },
     {
-      "row": 76,
-      "school_code": 53747907,
+      "supervisor": "یونس حسینی",
+      "school_code": "53747907",
       "school_name": "عشایری ملوانلوتیره 1",
-      "manager_name": "محمد غالب حصار",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 2,
-        "total": 3
-      },
-      "GIS": "37.858652, 55.596037",
-      "location": {
-        "latitude": 37.858652,
-        "longitude": 55.596037
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21980561",
-      "manager_phone": "09038059808"
+      "teacher_name": "محمد غالب حصار",
+      "personnel_code": "21980561",
+      "phone": "09038059808",
+      "latitude": 37.858652,
+      "longitude": 55.596037,
+      "classes": 1,
+      "girls": 1,
+      "boys": 2,
+      "students": 3,
+      "space_type": "کانکس"
     },
     {
-      "row": 77,
-      "school_code": 80045795,
+      "supervisor": "یونس حسینی",
+      "school_code": "80045795",
       "school_name": "شهدای مرزبانی",
-      "manager_name": "عماد صفدرزاده سرچشمه",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 1,
-        "boys": 3,
-        "total": 4
-      },
-      "GIS": "37.796117, 55.398468",
-      "location": {
-        "latitude": 37.796117,
-        "longitude": 55.398468
-      },
-      "facility_type": "ساختمان گلی سنگی",
-      "manager_personnel_code": "21050150",
-      "manager_phone": "09375042343"
+      "teacher_name": "عماد صفدرزاده سرچشمه",
+      "personnel_code": "21050150",
+      "phone": "09375042343",
+      "latitude": 37.796117,
+      "longitude": 55.398468,
+      "classes": 1,
+      "girls": 1,
+      "boys": 3,
+      "students": 4,
+      "space_type": "ساختمان گلی سنگی"
     },
     {
-      "row": 78,
-      "school_code": 95142853,
+      "supervisor": "یونس حسینی",
+      "school_code": "95142853",
       "school_name": "شهید جوادی",
-      "manager_name": "سجاد عمارلو(شیفت اصلی)",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 0,
-        "boys": 2,
-        "total": 2
-      },
-      "GIS": "37.855291, 55.646061",
-      "location": {
-        "latitude": 37.855291,
-        "longitude": 55.646061
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "21980560",
-      "manager_phone": "09154815615"
+      "teacher_name": "سجاد عمارلو(شیفت اصلی)",
+      "personnel_code": "21980560",
+      "phone": "09154815615",
+      "latitude": 37.855291,
+      "longitude": 55.646061,
+      "classes": 1,
+      "girls": 0,
+      "boys": 2,
+      "students": 2,
+      "space_type": "کانکس"
     },
     {
-      "row": 79,
-      "school_code": 95142857,
+      "supervisor": "یونس حسینی",
+      "school_code": "95142857",
       "school_name": "شهید احیا حسنی",
-      "manager_name": "حمید سمیعی",
-      "educational_guide": "یونس حسینی",
-      "classrooms": 1,
-      "students": {
-        "girls": 2,
-        "boys": 1,
-        "total": 3
-      },
-      "GIS": "37.835054, 55.566274",
-      "location": {
-        "latitude": 37.835054,
-        "longitude": 55.566274
-      },
-      "facility_type": "کانکس",
-      "manager_personnel_code": "94060985",
-      "manager_phone": "09158869554"
+      "teacher_name": "حمید سمیعی",
+      "personnel_code": "94060985",
+      "phone": "09158869554",
+      "latitude": 37.835054,
+      "longitude": 55.566274,
+      "classes": 1,
+      "girls": 2,
+      "boys": 1,
+      "students": 3,
+      "space_type": "کانکس"
     }
+  ],
+  "teachers": [
+    {
+      "personnel_code": "21030383",
+      "teacher_name": "سهیل قربان پور",
+      "phone": "09929608016"
+    },
+    {
+      "personnel_code": "21000426",
+      "teacher_name": "جواد محمدی",
+      "phone": "09038533964"
+    },
+    {
+      "personnel_code": "96135764",
+      "teacher_name": "ولی امامی",
+      "phone": "09158893451"
+    },
+    {
+      "personnel_code": "11811828",
+      "teacher_name": "ابوالحسن صابر ورگ",
+      "phone": "09394333500"
+    },
+    {
+      "personnel_code": "32091353",
+      "teacher_name": "محمدعلی گلدی پور",
+      "phone": "09376122151"
+    },
+    {
+      "personnel_code": "32093318",
+      "teacher_name": "اشرف خسروانی درپرچین",
+      "phone": "09151887570"
+    },
+    {
+      "personnel_code": "21030424",
+      "teacher_name": "حسین حسن زاده",
+      "phone": "09921551602"
+    },
+    {
+      "personnel_code": "21000957",
+      "teacher_name": "امیر محمد لطیفی",
+      "phone": "09154936887"
+    },
+    {
+      "personnel_code": "21000683",
+      "teacher_name": "امين عيدمحمدزاده عبداباد",
+      "phone": "09332846364"
+    },
+    {
+      "personnel_code": "21040057",
+      "teacher_name": "مهدی رشیدی توپکانلو",
+      "phone": "09050133276"
+    },
+    {
+      "personnel_code": "21040360",
+      "teacher_name": "امین مقدس کورکانلو",
+      "phone": "09157189683"
+    },
+    {
+      "personnel_code": "21020924",
+      "teacher_name": "محمد رضا پناهی",
+      "phone": "09307677890"
+    },
+    {
+      "personnel_code": "21040768",
+      "teacher_name": "جلیل نشان",
+      "phone": "09358895982"
+    },
+    {
+      "personnel_code": "21000914",
+      "teacher_name": "علی محمد نادری",
+      "phone": "09157196210"
+    },
+    {
+      "personnel_code": "21040059",
+      "teacher_name": "محمد کاظم زاده مایوان",
+      "phone": "09373931490"
+    },
+    {
+      "personnel_code": "21040412",
+      "teacher_name": "جواد قوی هیکل بوانلو",
+      "phone": "09919792097"
+    },
+    {
+      "personnel_code": "21040055",
+      "teacher_name": "عارف قوی اندام",
+      "phone": "09154916288"
+    },
+    {
+      "personnel_code": "21001031",
+      "teacher_name": "محمد مهدی بک زاده باغان",
+      "phone": "09936138851"
+    },
+    {
+      "personnel_code": "32091378",
+      "teacher_name": "کیوان نادری",
+      "phone": "09151887841"
+    },
+    {
+      "personnel_code": "21020883",
+      "teacher_name": "مهدی آقاخانی",
+      "phone": "09960990611"
+    },
+    {
+      "personnel_code": "21980763",
+      "teacher_name": "علی کریمیان باغ محله",
+      "phone": "09105121098"
+    },
+    {
+      "personnel_code": "21040358",
+      "teacher_name": "امیر علی محمدی زارع",
+      "phone": "09333497319"
+    },
+    {
+      "personnel_code": "21041331",
+      "teacher_name": "مرتضی کاظم پور",
+      "phone": "09153889200"
+    },
+    {
+      "personnel_code": "21990055",
+      "teacher_name": "حسن خوش خبرامیرانلو",
+      "phone": "09911572559"
+    },
+    {
+      "personnel_code": "21020456",
+      "teacher_name": "علی حیدر پور سکه",
+      "phone": "09157424629"
+    },
+    {
+      "personnel_code": "21030328",
+      "teacher_name": "سیدسعید حسین زاده",
+      "phone": "09154562978"
+    },
+    {
+      "personnel_code": "21040056",
+      "teacher_name": "سینا سیف اله زاده",
+      "phone": "09157194058"
+    },
+    {
+      "personnel_code": "21990062",
+      "teacher_name": "وحید گوهرنیا",
+      "phone": "09915157001"
+    },
+    {
+      "personnel_code": "21030469",
+      "teacher_name": "میلاد علینژاد",
+      "phone": "09930602190"
+    },
+    {
+      "personnel_code": "21030353",
+      "teacher_name": "مصطفی رسولی",
+      "phone": "09157423137"
+    },
+    {
+      "personnel_code": "21000951",
+      "teacher_name": "یاسین بختیاری",
+      "phone": "09013972477"
+    },
+    {
+      "personnel_code": "21001033",
+      "teacher_name": "پوریا جعفری",
+      "phone": "09156412823"
+    },
+    {
+      "personnel_code": "21030319",
+      "teacher_name": "میلاد زمانی",
+      "phone": "09039192508"
+    },
+    {
+      "personnel_code": "21030298",
+      "teacher_name": "سید حسین جعفرزاده",
+      "phone": "09361895815"
+    },
+    {
+      "personnel_code": "32091586",
+      "teacher_name": "محمد فضلی قهرمانلو",
+      "phone": "09151890903"
+    },
+    {
+      "personnel_code": "21030368",
+      "teacher_name": "سجاد سعادت",
+      "phone": "09007071110"
+    },
+    {
+      "personnel_code": "21000378",
+      "teacher_name": "اميرحسين صبور",
+      "phone": "09904172097"
+    },
+    {
+      "personnel_code": "34990190",
+      "teacher_name": "سیدسعید محسنی",
+      "phone": "09155983634"
+    },
+    {
+      "personnel_code": "32065128",
+      "teacher_name": "حیدرعلی شهیدیان",
+      "phone": "09035157463"
+    },
+    {
+      "personnel_code": "21000958",
+      "teacher_name": "محمد رضا مایل",
+      "phone": "09211828854"
+    },
+    {
+      "personnel_code": "21001035",
+      "teacher_name": "امیر حسین حیدرزاده حصار",
+      "phone": "09035913617"
+    },
+    {
+      "personnel_code": "21030299",
+      "teacher_name": "داود جهاندیده",
+      "phone": "09359598341"
+    },
+    {
+      "personnel_code": "94060934",
+      "teacher_name": "مهدی خودآرام",
+      "phone": "09933234302"
+    },
+    {
+      "personnel_code": "94060958",
+      "teacher_name": "احمد فرهادی",
+      "phone": "09013571096"
+    },
+    {
+      "personnel_code": "34990271",
+      "teacher_name": "علی شکفته",
+      "phone": "09384337676"
+    },
+    {
+      "personnel_code": "34990171",
+      "teacher_name": "علی تقویان",
+      "phone": "09388361702"
+    },
+    {
+      "personnel_code": "94060986",
+      "teacher_name": "موسی سعادتیار چوکانلو",
+      "phone": "09930272171"
+    },
+    {
+      "personnel_code": "21000457",
+      "teacher_name": "سید محمد مهدی ولی زاده سکه",
+      "phone": "09014932534"
+    },
+    {
+      "personnel_code": "21031494",
+      "teacher_name": "بهنام حیدری",
+      "phone": "09921904221"
+    },
+    {
+      "personnel_code": "21001034",
+      "teacher_name": "جعفر حبیبی قولانلو",
+      "phone": "09934054998"
+    },
+    {
+      "personnel_code": "34990169",
+      "teacher_name": "مهدی مومنی نسب",
+      "phone": "09051901431"
+    },
+    {
+      "personnel_code": "21020867",
+      "teacher_name": "احسان مینا",
+      "phone": "09921881619"
+    },
+    {
+      "personnel_code": "21001038",
+      "teacher_name": "متین طاهری",
+      "phone": "09301507882"
+    },
+    {
+      "personnel_code": "21001032",
+      "teacher_name": "مهدی تنها",
+      "phone": "09381843293"
+    },
+    {
+      "personnel_code": "21001037",
+      "teacher_name": "مصطفی صابریان",
+      "phone": "09928106265"
+    },
+    {
+      "personnel_code": "21001040",
+      "teacher_name": "رضا محمودی",
+      "phone": "09915499149"
+    },
+    {
+      "personnel_code": "21000956",
+      "teacher_name": "عرفان علیزاده شیروان",
+      "phone": "09033865617"
+    },
+    {
+      "personnel_code": "21000950",
+      "teacher_name": "امیرحسین اخلاقیان",
+      "phone": "09397446134"
+    },
+    {
+      "personnel_code": "21000955",
+      "teacher_name": "رضا رحیمیان",
+      "phone": "09386230635"
+    },
+    {
+      "personnel_code": "21000954",
+      "teacher_name": "محمد حسام خزایی",
+      "phone": "09962940944"
+    },
+    {
+      "personnel_code": "21001039",
+      "teacher_name": "محمد محمد زاده",
+      "phone": "09052117082"
+    },
+    {
+      "personnel_code": "21030430",
+      "teacher_name": "یونس محمدابراهیم زاده سپاسگزار",
+      "phone": "09961019848"
+    },
+    {
+      "personnel_code": "21030344",
+      "teacher_name": "عباس  صدیق زاده",
+      "phone": "09928566037"
+    },
+    {
+      "personnel_code": "21030454",
+      "teacher_name": "علی رستگار",
+      "phone": "09933740221"
+    },
+    {
+      "personnel_code": "21000304",
+      "teacher_name": "رضا رضايي مقدم رشوانلو",
+      "phone": "09357806498"
+    },
+    {
+      "personnel_code": "21030415",
+      "teacher_name": "علیرضا اکبری بهمدی",
+      "phone": "09905059502"
+    },
+    {
+      "personnel_code": "94049096",
+      "teacher_name": "احمد صدیق زاده",
+      "phone": "09157164247"
+    },
+    {
+      "personnel_code": "21030345",
+      "teacher_name": "رحیم قربانی",
+      "phone": "09915847468"
+    },
+    {
+      "personnel_code": "21980561",
+      "teacher_name": "محمد غالب حصار",
+      "phone": "09038059808"
+    },
+    {
+      "personnel_code": "21050150",
+      "teacher_name": "عماد صفدرزاده سرچشمه",
+      "phone": "09375042343"
+    },
+    {
+      "personnel_code": "21980560",
+      "teacher_name": "سجاد عمارلو",
+      "phone": "09154815615"
+    },
+    {
+      "personnel_code": "94060985",
+      "teacher_name": "حمید سمیعی",
+      "phone": "09158869554"
+    }
+  ],
+  "assignments": [
+    {
+      "personnel_code": "21030383",
+      "school_code": "40978838"
+    },
+    {
+      "personnel_code": "21000426",
+      "school_code": "53732901"
+    },
+    {
+      "personnel_code": "96135764",
+      "school_code": "53733101"
+    },
+    {
+      "personnel_code": "11811828",
+      "school_code": "53747008"
+    },
+    {
+      "personnel_code": "32091353",
+      "school_code": "53747103"
+    },
+    {
+      "personnel_code": "96135764",
+      "school_code": "53748909"
+    },
+    {
+      "personnel_code": "32093318",
+      "school_code": "95142851"
+    },
+    {
+      "personnel_code": "21030424",
+      "school_code": "96044649"
+    },
+    {
+      "personnel_code": "21000957",
+      "school_code": "53732700"
+    },
+    {
+      "personnel_code": "21000683",
+      "school_code": "53732605"
+    },
+    {
+      "personnel_code": "21040057",
+      "school_code": "53749001"
+    },
+    {
+      "personnel_code": "21040360",
+      "school_code": "53733300"
+    },
+    {
+      "personnel_code": "21020924",
+      "school_code": "53759401"
+    },
+    {
+      "personnel_code": "21040768",
+      "school_code": "53739703"
+    },
+    {
+      "personnel_code": "21000914",
+      "school_code": "53752301"
+    },
+    {
+      "personnel_code": "21040768",
+      "school_code": "53732108"
+    },
+    {
+      "personnel_code": "21040059",
+      "school_code": "53732203"
+    },
+    {
+      "personnel_code": "21040412",
+      "school_code": "53732309"
+    },
+    {
+      "personnel_code": "21040055",
+      "school_code": "53732404"
+    },
+    {
+      "personnel_code": "21001031",
+      "school_code": "53731709"
+    },
+    {
+      "personnel_code": "32091378",
+      "school_code": "53732002"
+    },
+    {
+      "personnel_code": "21020883",
+      "school_code": "57675507"
+    },
+    {
+      "personnel_code": "21980763",
+      "school_code": "40978840"
+    },
+    {
+      "personnel_code": "21040358",
+      "school_code": "53731201"
+    },
+    {
+      "personnel_code": "21041331",
+      "school_code": "53733205"
+    },
+    {
+      "personnel_code": "21040358",
+      "school_code": "53747304"
+    },
+    {
+      "personnel_code": "21990055",
+      "school_code": "53747801"
+    },
+    {
+      "personnel_code": "21020456",
+      "school_code": "53748105"
+    },
+    {
+      "personnel_code": "21990055",
+      "school_code": "53748708"
+    },
+    {
+      "personnel_code": "21030328",
+      "school_code": "53759103"
+    },
+    {
+      "personnel_code": "21040056",
+      "school_code": "53759304"
+    },
+    {
+      "personnel_code": "21990062",
+      "school_code": "53715608"
+    },
+    {
+      "personnel_code": "21030469",
+      "school_code": "53726701"
+    },
+    {
+      "personnel_code": "21030353",
+      "school_code": "53731000"
+    },
+    {
+      "personnel_code": "21000951",
+      "school_code": "53731307"
+    },
+    {
+      "personnel_code": "21001033",
+      "school_code": "53731804"
+    },
+    {
+      "personnel_code": "21030319",
+      "school_code": "53746905"
+    },
+    {
+      "personnel_code": "21030298",
+      "school_code": "53748602"
+    },
+    {
+      "personnel_code": "32091586",
+      "school_code": "53759209"
+    },
+    {
+      "personnel_code": "21030368",
+      "school_code": "95142855"
+    },
+    {
+      "personnel_code": "21000378",
+      "school_code": "95142856"
+    },
+    {
+      "personnel_code": "34990190",
+      "school_code": "96044648"
+    },
+    {
+      "personnel_code": "32065128",
+      "school_code": "96069727"
+    },
+    {
+      "personnel_code": "21000958",
+      "school_code": "96118526"
+    },
+    {
+      "personnel_code": "21001035",
+      "school_code": "53731106"
+    },
+    {
+      "personnel_code": "21030299",
+      "school_code": "53731901"
+    },
+    {
+      "personnel_code": "21001035",
+      "school_code": "53746801"
+    },
+    {
+      "personnel_code": "94060934",
+      "school_code": "53747505"
+    },
+    {
+      "personnel_code": "94060958",
+      "school_code": "53747600"
+    },
+    {
+      "personnel_code": "34990271",
+      "school_code": "53748200"
+    },
+    {
+      "personnel_code": "34990171",
+      "school_code": "53748306"
+    },
+    {
+      "personnel_code": "94060986",
+      "school_code": "53748401"
+    },
+    {
+      "personnel_code": "21000457",
+      "school_code": "53748803"
+    },
+    {
+      "personnel_code": "21031494",
+      "school_code": "53759008"
+    },
+    {
+      "personnel_code": "21001034",
+      "school_code": "95041762"
+    },
+    {
+      "personnel_code": "34990169",
+      "school_code": "95142854"
+    },
+    {
+      "personnel_code": "21020867",
+      "school_code": "96118662"
+    },
+    {
+      "personnel_code": "21001038",
+      "school_code": "53731402"
+    },
+    {
+      "personnel_code": "21001032",
+      "school_code": "53731508"
+    },
+    {
+      "personnel_code": "21001037",
+      "school_code": "53732501"
+    },
+    {
+      "personnel_code": "21001040",
+      "school_code": "53742400"
+    },
+    {
+      "personnel_code": "21000956",
+      "school_code": "53747401"
+    },
+    {
+      "personnel_code": "21000950",
+      "school_code": "53747706"
+    },
+    {
+      "personnel_code": "21000955",
+      "school_code": "53748001"
+    },
+    {
+      "personnel_code": "21000954",
+      "school_code": "53749107"
+    },
+    {
+      "personnel_code": "21001039",
+      "school_code": "96069728"
+    },
+    {
+      "personnel_code": "21980763",
+      "school_code": "96069946"
+    },
+    {
+      "personnel_code": "21030430",
+      "school_code": "40978839"
+    },
+    {
+      "personnel_code": "21030344",
+      "school_code": "53731603"
+    },
+    {
+      "personnel_code": "21030454",
+      "school_code": "53732806"
+    },
+    {
+      "personnel_code": "21000304",
+      "school_code": "53736909"
+    },
+    {
+      "personnel_code": "21030415",
+      "school_code": "53738500"
+    },
+    {
+      "personnel_code": "94049096",
+      "school_code": "53738606"
+    },
+    {
+      "personnel_code": "21030345",
+      "school_code": "53738701"
+    },
+    {
+      "personnel_code": "21000304",
+      "school_code": "53738807"
+    },
+    {
+      "personnel_code": "21980561",
+      "school_code": "53747907"
+    },
+    {
+      "personnel_code": "21050150",
+      "school_code": "80045795"
+    },
+    {
+      "personnel_code": "21980560",
+      "school_code": "95142853"
+    },
+    {
+      "personnel_code": "94060985",
+      "school_code": "95142857"
+    }
+  ],
+  "supervisors": [
+    "جلال عدالت",
+    "حسین ریحانی",
+    "سید حسن باقرزاده",
+    "سید محسن علوی",
+    "محسن اسمعیلی",
+    "هادی الهی",
+    "یونس حسینی"
   ]
 }
