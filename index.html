@@ -58,7 +58,8 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .tabbar{display:flex;gap:7px;flex-wrap:wrap;padding:10px 12px 0;background:#f4f6f8}
 .tab-btn{border:1px solid #cbd5df;background:#fff;color:#173b57;border-radius:9px;padding:10px 16px;font:inherit;font-size:13px;cursor:pointer}
 .tab-btn.active{background:#173b57;color:#fff;border-color:#173b57}
-.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tabbar{position:relative;z-index:20;isolation:isolate}.tab-btn{pointer-events:auto;touch-action:pan-y}.tab-content{display:none;position:relative;z-index:1}.tab-content.active{display:block}
+.tab-btn{position:relative;user-select:none;cursor:grab}.tab-btn:active{cursor:grabbing}.tab-btn.dragging{opacity:.45}.tab-btn.drag-over{outline:2px dashed #176b87;outline-offset:2px}.tab-btn.active 
+.tab-content{display:none}.tab-content.active{display:block}
 .stats-page{padding:14px;height:calc(100vh - 145px);overflow:auto}
 .stats-page .stats-panel{max-width:900px;margin:0 auto;padding:18px}
 .stats-page .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -125,25 +126,12 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 .roster-import summary{cursor:pointer;color:#475467;font-size:12px}
 .roster-import input[type=file]{margin-top:8px}
 @media(max-width:650px){.admin-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-section-heading{align-items:flex-start;flex-direction:column}.admin-report-toolbar{align-items:stretch;flex-direction:column}.admin-report-toolbar input{max-width:none}}
-
-.admin-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
-.admin-chart-card{border:1px solid #e1e7ec;border-radius:10px;padding:14px;background:#fff;min-width:0}
-.admin-chart-card h3{margin:0 0 12px;color:#173b57;font-size:14px}
-.chart-row{display:grid;grid-template-columns:minmax(90px,1fr) minmax(80px,2fr) 42px;gap:8px;align-items:center;margin:10px 0;font-size:12px}
-.chart-label{overflow-wrap:anywhere}
-.chart-track{height:12px;background:#edf1f4;border-radius:20px;overflow:hidden}
-.chart-fill{height:100%;border-radius:20px;background:#18865f}
-.chart-fill.absent{background:#c65b5b}.chart-fill.review{background:#d69a32}.chart-fill.outside{background:#7b8794}
-.chart-value{text-align:left;font-weight:bold;font-variant-numeric:tabular-nums}
-.jalali-date-input{direction:ltr;text-align:center;letter-spacing:1px}
-@media(max-width:700px){.admin-charts{grid-template-columns:1fr}.chart-row{grid-template-columns:minmax(75px,1fr) minmax(70px,1.5fr) 38px}}
 </style></head><body>
 <header><h1>اطلس مدارس عشایری شهرستان شیروان</h1><div class="sub">نمایش موقعیت مکانی و پرونده اطلاعاتی مدارس عشایری شهرستان شیروان</div></header>
 <nav class="tabbar" aria-label="بخش‌های اطلس">
 <button type="button" class="tab-btn active" data-tab="mapTab" draggable="true">نقشه مدارس</button>
 <button type="button" class="tab-btn" data-tab="statsTab" draggable="true">پنل آماری</button>
 <button type="button" class="tab-btn" data-tab="attendanceTab" draggable="true">حضور و غیاب</button>
-<button type="button" class="tab-btn" data-tab="attendanceStatsTab" draggable="true">آمار حضور معلمان</button>
 </nav>
 <section id="mapTab" class="tab-content active">
 <div class="layout"><aside class="panel"><div class="stat">تعداد مدارس: <span id="count">در حال بارگذاری...</span></div>
@@ -184,10 +172,8 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
     <div id="attStatus" class="attendance-status" role="status" aria-live="polite"></div>
   </div>
 
-</section>
-<section id="attendanceStatsTab" class="tab-content attendance-page">
   <div class="attendance-card admin-card">
-    <h2>آمار حضور معلمان و گزارش‌های مدیریتی</h2>
+    <h2>گزارش حضور معلمان</h2>
     <p class="attendance-help">رمز مدیریتی را وارد کنید تا آمار و فهرست حضور معلمان نمایش داده شود.</p>
     <label for="attAdminToken">رمز مدیریتی</label>
     <div class="attendance-inline">
@@ -207,8 +193,8 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
 
     <div id="adminDashboard" hidden>
       <div class="admin-report-toolbar">
-        <label for="adminReportDate">تاریخ گزارش (شمسی)</label>
-        <input id="adminReportDate" type="text" inputmode="numeric" autocomplete="off" placeholder="۱۴۰۵/۰۱/۰۱" aria-label="تاریخ شمسی گزارش">
+        <label for="adminReportDate">تاریخ گزارش</label>
+        <input id="adminReportDate" type="date">
         <button type="button" id="adminRefreshBtn">به‌روزرسانی گزارش</button>
       </div>
       <div id="adminSummary" class="admin-summary"></div>
@@ -216,7 +202,6 @@ header{background:#173b57;color:#fff;padding:16px 20px}h1{font-size:22px;margin:
         <div class="admin-progress-heading"><strong>درصد ثبت حضور کل شهرستان</strong><strong id="adminPercent">—</strong></div>
         <div class="admin-progress"><div id="adminProgressBar"></div></div>
       </div>
-      <div id="adminCharts" class="admin-charts"></div>
       <div class="admin-report-section">
         <div class="admin-section-heading">
           <h3>فهرست همه معلمان</h3>
@@ -390,35 +375,23 @@ async function loadSchools() {
     const response=await fetch('./schools-v3.json');
     if(!response.ok) throw new Error('HTTP '+response.status);
     const data=await response.json();
-    // Normalize both flat and nested student-count schemas.
-    const pick=(obj,keys)=>{for(const k of keys){if(obj&&obj[k]!==undefined&&obj[k]!==null&&obj[k]!=='')return obj[k];}return undefined;};
-    const numeric=(v)=>{
-      if(v&&typeof v==='object') v=pick(v,['count','value','total','number','تعداد']);
-      const n=Number(String(v??'').replace(/[٬,]/g,'').trim());
-      return Number.isFinite(n)?n:0;
-    };
-    schools=(data.schools||[]).map(x=>{
-      const st=x.students&&typeof x.students==='object'?x.students:{};
-      const girls=pick(x,['girls','female_students','female'])??pick(st,['girls','girl','female','female_count','دختر','دانش آموز دختر']);
-      const boys=pick(x,['boys','male_students','male'])??pick(st,['boys','boy','male','male_count','پسر','دانش آموز پسر']);
-      const rawTotal=pick(x,['total_students','student_total','students_count'])??pick(st,['total','sum','count','جمع','مجموع']);
-      const total=rawTotal!==undefined?numeric(rawTotal):(numeric(girls)+numeric(boys));
-      const lat=Number(pick(x,['latitude','lat','y']));
-      const lon=Number(pick(x,['longitude','lon','lng','x']));
-      return {
-        name:pick(x,['school_name','name']),
-        code:String(pick(x,['school_code','code'])??''),
-        manager:pick(x,['teacher_name','manager','teacher']),
-        personnelCode:String(pick(x,['personnel_code','teacher_code','personnelCode'])??''),
-        phone:String(pick(x,['phone','teacher_phone','mobile'])??''),
-        guide:pick(x,['supervisor','guide','supervisor_name']),
-        classrooms:numeric(pick(x,['classes','classrooms','class_count'])),
-        girls:numeric(girls), boys:numeric(boys), total,
-        facility:pick(x,['space_type','facility','building_type']),
-        gis:(Number.isFinite(lat)&&Number.isFinite(lon))?`${lat}, ${lon}`:'',
-        lat, lon
-      };
-    }).filter(x=>x.name);
+    // Match the actual schools-v3.json schema (flat fields).
+    schools=(data.schools||[]).map(x=>({
+      name:x.school_name,
+      code:String(x.school_code??''),
+      manager:x.teacher_name,
+      personnelCode:String(x.personnel_code??''),
+      phone:String(x.phone??''),
+      guide:x.supervisor,
+      classrooms:x.classes,
+      girls:x.girls,
+      boys:x.boys,
+      total:x.students,
+      facility:x.space_type,
+      gis:(Number.isFinite(Number(x.latitude))&&Number.isFinite(Number(x.longitude)))?`${x.latitude}, ${x.longitude}`:'',
+      lat:Number(x.latitude),
+      lon:Number(x.longitude)
+    })).filter(x=>x.name);
     if(schools.length!==79) throw new Error('Expected 79 records, got '+schools.length);
     render();
     updateStats();
@@ -451,6 +424,7 @@ function activateTab(button) {
   },180);
 }
 document.querySelectorAll('.tab-btn').forEach(button=>{
+  button.addEventListener('click',e=>{if(e.target.closest('[data-move]'))return;activateTab(button);});
   button.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',button.dataset.tab);e.dataTransfer.effectAllowed='move';button.classList.add('dragging');});
   button.addEventListener('dragend',()=>{button.classList.remove('dragging');document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('drag-over'));});
   button.addEventListener('dragover',e=>{e.preventDefault();button.classList.add('drag-over');});
@@ -462,26 +436,8 @@ document.querySelectorAll('.tab-btn').forEach(button=>{
     saveTabOrder();
   });
 });
-// Bind activation directly to each tab button. This remains reliable after
-// drag-and-drop reordering and works with mouse, touch-generated clicks, and keyboard.
-document.querySelectorAll('.tab-btn[data-tab]').forEach(button=>{
-  button.addEventListener('click',e=>{
-    e.preventDefault();
-    activateTab(button);
-  });
-});
-function saveTabOrder(){
-  try { localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(',')); }
-  catch(e) { console.warn('Tab order could not be saved.',e); }
-}
-function restoreTabOrder(){
-  try {
-    const saved=localStorage.getItem('atlasTabOrder');
-    if(!saved)return;
-    const bar=document.querySelector('.tabbar');
-    saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});
-  } catch(e) { console.warn('Saved tab order could not be restored.',e); }
-}
+function saveTabOrder(){localStorage.setItem('atlasTabOrder',[...document.querySelectorAll('.tab-btn')].map(b=>b.dataset.tab).join(','));}
+function restoreTabOrder(){const saved=localStorage.getItem('atlasTabOrder');if(!saved)return;const bar=document.querySelector('.tabbar');saved.split(',').forEach(id=>{const b=bar.querySelector(`.tab-btn[data-tab="${id}"]`);if(b)bar.appendChild(b);});}
 restoreTabOrder();
 search.addEventListener('input',e=>render(e.target.value));
 document.getElementById('schoolProfile').addEventListener('click',e=>{
@@ -556,7 +512,18 @@ attSubmitBtn.addEventListener('click',async()=>{
         accuracy_m:position.coords.accuracy,
         submission_id:submissionId
       })});
-      attStatus.textContent=data.status==='duplicate'?'این درخواست قبلاً ثبت شده است.':('ثبت حضور انجام شد. وضعیت: '+(data.attendance_status||data.status));
+      const attendanceResult=data.attendance_status||data.status;
+      if(data.status==='duplicate'){
+        attStatus.textContent='این درخواست قبلاً ثبت شده است.';
+      }else if(attendanceResult==='outside_radius'){
+        attStatus.textContent='حضور شما خارج از محدوده مدرسه است.';
+      }else if(attendanceResult==='present'){
+        attStatus.textContent='حضور شما با موفقیت ثبت شد.';
+      }else if(attendanceResult==='review'){
+        attStatus.textContent='حضور شما ثبت شد و نیازمند بررسی است.';
+      }else{
+        attStatus.textContent='درخواست حضور ثبت شد.';
+      }
     }catch(e){attStatus.textContent=e.message;}
     finally{attSubmitBtn.disabled=!attSchoolSelect.value;}
   },error=>{
@@ -572,38 +539,11 @@ const adminStatus = document.getElementById('adminStatus');
 const adminDashboard = document.getElementById('adminDashboard');
 const adminDateInput = document.getElementById('adminReportDate');
 
-const persianDateFormatter = new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{
-  year:'numeric',month:'numeric',day:'numeric',timeZone:'UTC'
-});
-function gregorianToJalali(iso){
-  const [gy,gm,gd]=iso.split('-').map(Number);
-  const parts=persianDateFormatter.formatToParts(new Date(Date.UTC(gy,gm-1,gd)));
-  const get=k=>Number(parts.find(p=>p.type===k)?.value);
-  return `${get('year')}/${String(get('month')).padStart(2,'0')}/${String(get('day')).padStart(2,'0')}`;
-}
-function jalaliToGregorian(value){
-  const normalized=String(value||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[-.]/g,'/');
-  const m=normalized.match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/);
-  if(!m) throw new Error('تاریخ را به شکل شمسی مانند ۱۴۰۵/۰۱/۱۵ وارد کنید.');
-  const jy=Number(m[1]), jm=Number(m[2]), jd=Number(m[3]);
-  if(jm<1||jm>12||jd<1||jd>31) throw new Error('تاریخ شمسی معتبر نیست.');
-  const start=Date.UTC(jy+621,0,1), stop=Date.UTC(jy+623,0,1);
-  for(let time=start;time<stop;time+=86400000){
-    const parts=persianDateFormatter.formatToParts(new Date(time));
-    const get=k=>Number(parts.find(p=>p.type===k)?.value);
-    if(get('year')===jy&&get('month')===jm&&get('day')===jd){
-      const d=new Date(time);
-      return `${d.getUTCFullYear()}-${String(d.getUTCMonth()+1).padStart(2,'0')}-${String(d.getUTCDate()).padStart(2,'0')}`;
-    }
-  }
-  throw new Error('این تاریخ شمسی وجود ندارد.');
-}
-function localGregorianDateValue(){
+function localDateValue(){
   const d=new Date();
-  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 }
-adminDateInput.classList.add('jalali-date-input');
-adminDateInput.value=gregorianToJalali(localGregorianDateValue());
+adminDateInput.value=localDateValue();
 
 function attendanceStatusLabel(status){
   if(status==='present') return ['ثبت حضور','status-present'];
@@ -641,33 +581,14 @@ function renderAdminReport(data){
     ' ثبت حضور · '+Number(g.not_registered).toLocaleString('fa-IR')+' ثبت‌نکرده · <b>'+Number(g.percent).toLocaleString('fa-IR')+'٪</b></span></summary>'+
     '<div class="supervisor-detail">'+teacherTable(g.teachers||[])+'<button type="button" class="supervisor-download" data-export-supervisor="'+i+'">دانلود گزارش این راهبر</button></div></details>'
   ).join('')+'</div>';
-  const teachers=data.teachers||[];
-  const states=[
-    {key:'present',label:'ثبت حضور',cls:''},
-    {key:'review',label:'نیازمند بررسی',cls:'review'},
-    {key:'outside_radius',label:'خارج از محدوده',cls:'outside'},
-    {key:'registered',label:'ثبت‌شده؛ سایر وضعیت‌ها',cls:'review'},
-    {key:'not_registered',label:'ثبت‌نکرده',cls:'absent'}
-  ];
-  const stateCounts=states.map(st=>({...st,count:st.key==='registered'?teachers.filter(t=>t.status!=='present'&&t.status!=='review'&&t.status!=='outside_radius'&&t.status!=='not_registered').length:teachers.filter(t=>t.status===st.key).length}));
-  const maxState=Math.max(1,...stateCounts.map(x=>x.count));
-  const statusChart='<div class="admin-chart-card"><h3>وضعیت ثبت حضور معلمان</h3>'+stateCounts.map(x=>
-    '<div class="chart-row"><span class="chart-label">'+x.label+'</span><div class="chart-track"><div class="chart-fill '+x.cls+'" style="width:'+(x.count/maxState*100)+'%"></div></div><span class="chart-value">'+x.count.toLocaleString('fa-IR')+'</span></div>'
-  ).join('')+'</div>';
-  const maxSupervisor=Math.max(1,...supervisors.map(g=>Number(g.total)||0));
-  const supervisorChart='<div class="admin-chart-card"><h3>درصد ثبت حضور به تفکیک راهبر</h3>'+(supervisors.length?supervisors.map(g=>
-    '<div class="chart-row"><span class="chart-label">'+esc(g.supervisor_name)+'</span><div class="chart-track"><div class="chart-fill" style="width:'+Math.max(0,Math.min(100,Number(g.percent)||0))+'%"></div></div><span class="chart-value">'+Number(g.percent||0).toLocaleString('fa-IR')+'٪</span></div>'
-  ).join(''):'<p class="attendance-help">اطلاعات راهبران موجود نیست.</p>')+'</div>';
-  document.getElementById('adminCharts').innerHTML=statusChart+supervisorChart;
   adminDashboard.hidden=false;
-  adminStatus.textContent='گزارش تاریخ '+gregorianToJalali(data.date)+' با موفقیت دریافت شد.';
+  adminStatus.textContent='گزارش تاریخ '+data.date+' با موفقیت دریافت شد.';
 }
 async function loadAdminReport(){
   if(!adminToken){adminStatus.textContent='ابتدا رمز مدیریتی را وارد کنید.';return;}
   adminStatus.textContent='در حال دریافت گزارش...';
   try{
-    const jalaliDate=adminDateInput.value.trim();
-    const date=jalaliToGregorian(jalaliDate);
+    const date=adminDateInput.value||localDateValue();
     const data=await attendanceApi('/api/admin/attendance/report?date='+encodeURIComponent(date),{
       headers:{Authorization:'Bearer '+adminToken}
     });
@@ -722,13 +643,13 @@ function downloadTeacherCsv(filename,list){
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 document.getElementById('adminDownloadAll').addEventListener('click',()=>{
-  if(adminReportData) downloadTeacherCsv('گزارش-کلی-حضور-'+gregorianToJalali(adminReportData.date)+'.csv',adminReportData.teachers);
+  if(adminReportData) downloadTeacherCsv('گزارش-کلی-حضور-'+adminReportData.date+'.csv',adminReportData.teachers);
 });
 document.getElementById('adminSupervisors').addEventListener('click',e=>{
   const btn=e.target.closest('[data-export-supervisor]');
   if(!btn||!adminReportData)return;
   const group=adminReportData.supervisors[Number(btn.dataset.exportSupervisor)];
-  if(group) downloadTeacherCsv('گزارش-'+group.supervisor_name+'-'+gregorianToJalali(adminReportData.date)+'.csv',group.teachers);
+  if(group) downloadTeacherCsv('گزارش-'+group.supervisor_name+'-'+adminReportData.date+'.csv',group.teachers);
 });
 
 
