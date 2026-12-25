@@ -510,17 +510,34 @@ if (!attDeviceId) {
   attDeviceId = (crypto.randomUUID ? crypto.randomUUID() : 'br-' + Date.now() + '-' + Math.random().toString(36).slice(2));
   localStorage.setItem('shirvan_attendance_browser_id', attDeviceId);
 }
+// تبدیل ارقام فارسی و عربی به انگلیسی؛ کد پرسنلی با حفظ صفرهای ابتدایی ارسال می‌شود.
+function normalizePersonnelCode(value) {
+  return String(value || '').trim()
+    .replace(/[۰-۹]/g, digit => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
+    .replace(/[٠-٩]/g, digit => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)));
+}
 async function attendanceApi(path, options={}) {
-  const response = await fetch(ATTENDANCE_API + path, {
-    ...options,
-    headers: {'Content-Type':'application/json', ...(options.headers||{})}
-  });
-  const data = await response.json().catch(()=>({error:'پاسخ سرور قابل خواندن نیست.'}));
-  if (!response.ok) throw new Error(data.error || 'ارتباط با سامانه انجام نشد.');
-  return data;
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch(ATTENDANCE_API + path, {
+      ...options,
+      signal: controller.signal,
+      headers: {'Content-Type':'application/json', ...(options.headers||{})}
+    });
+    const data = await response.json().catch(()=>({error:'پاسخ سرور قابل خواندن نیست.'}));
+    if (!response.ok) throw new Error(data.error || 'ارتباط با سامانه انجام نشد.');
+    return data;
+  } catch (error) {
+    if (error.name === 'AbortError') throw new Error('پاسخ سرور بیش از ۱۰ ثانیه طول کشید؛ اتصال اینترنت را بررسی و دوباره تلاش کنید.');
+    if (error instanceof TypeError) throw new Error('ارتباط با سرور برقرار نشد؛ اتصال اینترنت را بررسی و دوباره تلاش کنید.');
+    throw error;
+  } finally {
+    clearTimeout(timeoutId);
+  }
 }
 attLookupBtn.addEventListener('click', async()=>{
-  const code=attCode.value.trim();
+  const code=normalizePersonnelCode(attCode.value);
   if(!code){attStatus.textContent='کد پرسنلی را وارد کنید.';return;}
   attLookupBtn.disabled=true;attStatus.textContent='در حال بررسی کد پرسنلی...';
   attTeacher=null;attTeacherInfo.hidden=true;attSchoolSelect.innerHTML='<option value="">در حال بارگذاری...</option>';attSchoolSelect.disabled=true;attSubmitBtn.disabled=true;
@@ -538,6 +555,12 @@ attLookupBtn.addEventListener('click', async()=>{
     attStatus.textContent=(data.schools||[]).length?'معلم شناسایی شد؛ مدرسه را انتخاب کنید.':'برای این معلم مدرسه فعالی ثبت نشده است.';
   }catch(e){attStatus.textContent=e.message;}
   finally{attLookupBtn.disabled=false;}
+});
+attCode.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !attLookupBtn.disabled) {
+    event.preventDefault();
+    attLookupBtn.click();
+  }
 });
 attSchoolSelect.addEventListener('change',()=>{attSubmitBtn.disabled=!attTeacher||!attSchoolSelect.value;});
 attSubmitBtn.addEventListener('click',async()=>{
