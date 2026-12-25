@@ -556,7 +556,16 @@ attSubmitBtn.addEventListener('click',async()=>{
         accuracy_m:position.coords.accuracy,
         submission_id:submissionId
       })});
-      attStatus.textContent=data.status==='duplicate'?'این درخواست قبلاً ثبت شده است.':('ثبت حضور انجام شد. وضعیت: '+(data.attendance_status||data.status));
+      const attendanceResult=data.attendance_status||data.status;
+      if(attendanceResult==='duplicate'){
+        attStatus.textContent='این درخواست قبلاً ثبت شده است.';
+      }else if(attendanceResult==='outside_radius'){
+        attStatus.textContent='حضور شما خارج از محدوده مدرسه است.';
+      }else if(attendanceResult==='present'){
+        attStatus.textContent='حضور شما با موفقیت ثبت شد.';
+      }else{
+        attStatus.textContent='درخواست حضور ثبت شد؛ وضعیت: '+String(attendanceResult||'نامشخص');
+      }
     }catch(e){attStatus.textContent=e.message;}
     finally{attSubmitBtn.disabled=!attSchoolSelect.value;}
   },error=>{
