@@ -510,12 +510,7 @@ if (!attDeviceId) {
   attDeviceId = (crypto.randomUUID ? crypto.randomUUID() : 'br-' + Date.now() + '-' + Math.random().toString(36).slice(2));
   localStorage.setItem('shirvan_attendance_browser_id', attDeviceId);
 }
-// تبدیل ارقام فارسی و عربی به انگلیسی؛ کد پرسنلی با حفظ صفرهای ابتدایی ارسال می‌شود.
-function normalizePersonnelCode(value) {
-  return String(value || '').trim()
-    .replace(/[۰-۹]/g, digit => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
-    .replace(/[٠-٩]/g, digit => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)));
-}
+// کد پرسنلی عیناً ارسال می‌شود؛ یکسان‌سازی ارقام در Worker انجام می‌شود تا قالب ذخیره‌شده حفظ شود.
 async function attendanceApi(path, options={}) {
   // درخواست را به‌صورت خودکار پس از چند ثانیه متوقف نمی‌کنیم؛
   // در اینترنت کند، پاسخ سرور ممکن است بیش از ۱۰ ثانیه زمان ببرد.
@@ -533,7 +528,7 @@ async function attendanceApi(path, options={}) {
   }
 }
 attLookupBtn.addEventListener('click', async()=>{
-  const code=normalizePersonnelCode(attCode.value);
+  const code=String(attCode.value || '').trim();
   if(!code){attStatus.textContent='کد پرسنلی را وارد کنید.';return;}
   attLookupBtn.disabled=true;attStatus.textContent='در حال بررسی کد پرسنلی...';
   attTeacher=null;attTeacherInfo.hidden=true;attSchoolSelect.innerHTML='<option value="">در حال بارگذاری...</option>';attSchoolSelect.disabled=true;attSubmitBtn.disabled=true;
